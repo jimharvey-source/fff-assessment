@@ -492,6 +492,7 @@ body{font-family:'Barlow',sans-serif;background:var(--white);color:var(--black);
         <input type="text" id="pro-name" maxlength="80" placeholder="Your name, as it should appear on the report" autocomplete="name">
         <input type="email" id="pro-email" maxlength="120" placeholder="Your email address" autocomplete="email">
       </div>
+      <p class="pro-small" id="pro-offer-note" style="display:none;color:#fff;font-weight:600;margin-bottom:8px"></p>
       <button class="pro-buy" id="pro-buy" type="button" onclick="proBuy()">Get my full report: &pound;39</button>
       <label class="pro-optin"><input type="checkbox" id="pro-optin"> Send me the Presentation Guru emails as well. Unsubscribe any time.</label>
       <p class="pro-small">Price includes VAT. Have a launch code? Enter it at checkout. Payment by Stripe. <a href="/terms" target="_blank" rel="noopener noreferrer" style="color:inherit">Terms of sale</a> and <a href="/privacy" target="_blank" rel="noopener noreferrer" style="color:inherit">privacy</a>.</p>
@@ -827,7 +828,7 @@ async function proBuy(){
   try{
     var token=await proRun();if(!token)return;
     if(typeof gtag!=='undefined')gtag('event','pro_checkout_started',{event_category:'FFF Pro'});
-    var res=await fetch('/api/create-checkout',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({token:token})});
+    var res=await fetch('/api/create-checkout',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({token:token,offer:proOffer()})});
     var out={};try{out=await res.json();}catch(e){}
     if(!res.ok||!out.url){proMsg(out.error||'Checkout could not start. Please try again.');return;}
     window.location.href=out.url;
@@ -848,6 +849,15 @@ async function proRedeem(){
   }catch(e){console.error(e);proMsg('Something went wrong. Please try again.');}
   finally{proBusy(false);}
 }
+// Reader offers come only from a link (?offer=guru). The code itself never
+// appears on the page; the server applies it at checkout. The offer is kept
+// for the visit, because the link lands on the start of the questionnaire.
+var PRO_OFFERS={guru:{label:'Presentation Guru reader price',price:'&pound;19'}};
+function proOffer(){
+  var m=window.location.search.match(/[?&]offer=([a-z0-9-]+)/i),o=m?m[1].toLowerCase():'';
+  try{if(o&&PRO_OFFERS[o])sessionStorage.setItem('fffOffer',o);else o=sessionStorage.getItem('fffOffer')||'';}catch(e){}
+  return PRO_OFFERS[o]?o:'';
+}
 // Soft launch: the Pro card shows only with ?pro=1 until PRO_LIVE is true.
 var PRO_LIVE=true;
 function proPrefill(){
@@ -855,7 +865,14 @@ function proPrefill(){
   var e=document.getElementById('email-input');var n=document.getElementById('report-name');
   if(e&&e.value)document.getElementById('pro-email').value=e.value.trim();
   if(n&&n.value)document.getElementById('pro-name').value=n.value.trim();
+  var o=proOffer();
+  if(o){
+    document.getElementById('pro-buy').innerHTML='Get my full report: <s style="opacity:.6">&pound;39</s> '+PRO_OFFERS[o].price;
+    document.getElementById('pro-offer-note').innerHTML=PRO_OFFERS[o].label+': '+PRO_OFFERS[o].price+', applied automatically at checkout.';
+    document.getElementById('pro-offer-note').style.display='block';
+  }
 }
+proOffer();
 
 function toggleCat(id){document.getElementById(id).closest('.practice-category').classList.toggle('open');}
 
