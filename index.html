@@ -181,6 +181,11 @@ body{font-family:'Barlow',sans-serif;background:var(--white);color:var(--black);
 .results-cta a{display:inline-block;background:var(--red);color:var(--white);font-family:'Barlow Condensed',sans-serif;font-size:16px;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;padding:13px 32px;border-radius:2px;text-decoration:none;transition:background 0.2s;}
 .results-cta a:hover{background:var(--red-dark);}
 .cta-buttons{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:4px;}
+.pdf-optin{display:block;max-width:360px;margin:4px auto 14px;text-align:left;color:rgba(255,255,255,0.75);font-size:14px;line-height:1.5;cursor:pointer;}
+.pdf-optin input{margin-right:8px;vertical-align:middle;}
+.pdf-msg{color:#ff8a80;font-size:14px;min-height:18px;margin-bottom:8px;}
+.results-cta p.pdf-privacy{font-size:12px;color:rgba(255,255,255,0.45);margin:18px auto 0;}
+.results-cta p.pdf-privacy a{display:inline;background:none;padding:0;font-family:inherit;font-size:inherit;font-weight:400;text-transform:none;letter-spacing:0;color:inherit;text-decoration:underline;}
 .btn-pdf{display:inline-block;background:transparent;color:var(--white);font-family:'Barlow Condensed',sans-serif;font-size:16px;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;padding:13px 28px;border-radius:2px;border:2px solid rgba(255,255,255,0.4);cursor:pointer;transition:all 0.2s;}
 .btn-pdf:hover{border-color:var(--white);background:rgba(255,255,255,0.1);}
 .btn-subscribe{display:inline-block;background:var(--white);color:var(--black);font-family:'Barlow Condensed',sans-serif;font-size:16px;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;padding:13px 28px;border-radius:2px;text-decoration:none;transition:background 0.2s;}
@@ -443,18 +448,6 @@ body{font-family:'Barlow',sans-serif;background:var(--white);color:var(--black);
   </div>
 </section>
 
-<section id="screen-email" class="screen">
-  <div class="email-card">
-    <div class="badge">Almost there</div>
-    <h2>Your results are ready</h2>
-    <p>Enter your email to see your FFF profile, your scores, and a personalised development plan.</p>
-    <div class="email-input-wrap"><input type="email" id="email-input" placeholder="Your email address"></div>
-    <div class="email-error" id="email-error">Please enter a valid email address.</div>
-    <button class="btn-results" onclick="submitEmail()">See My Results</button>
-    <p class="email-privacy">No spam. Unsubscribe any time.</p>
-  </div>
-</section>
-
 <section id="screen-results" class="screen">
   <div class="results-hero">
     <div class="rlabel">Your FFF Profile</div>
@@ -512,17 +505,23 @@ body{font-family:'Barlow',sans-serif;background:var(--white);color:var(--black);
     </div>
   </div>
   <div class="results-cta">
-    <h3>Want to go deeper?</h3>
-    <p>Hundreds of free articles, podcasts and videos to build on every area of your profile.</p>
+    <h3>Get your results as a PDF</h3>
+    <p>A copy of your profile, your scores and your two priorities, with a first step for each. Free, in return for your email address.</p>
     <div class="name-input-wrap">
-      <label for="report-name">Add your name to the report (optional)</label>
-      <input type="text" id="report-name" maxlength="60" placeholder="Your name" oninput="updatePreparedFor()">
+      <label for="report-name">Your name (optional)</label>
+      <input type="text" id="report-name" maxlength="60" placeholder="Your name" autocomplete="name" oninput="updatePreparedFor()">
     </div>
+    <div class="name-input-wrap">
+      <label for="pdf-email">Your email address</label>
+      <input type="email" id="pdf-email" maxlength="120" placeholder="you@example.com" autocomplete="email">
+    </div>
+    <label class="pdf-optin"><input type="checkbox" id="pdf-optin"> Send me the Presentation Guru emails as well. Unsubscribe any time.</label>
+    <div class="pdf-msg" id="pdf-msg"></div>
     <div class="cta-buttons">
-      <button class="btn-pdf" onclick="downloadPDF()">Download Your Results as PDF</button>
-      <a class="btn-subscribe" href="https://presentation-guru.us5.list-manage.com/subscribe?u=816f112ee06e3f52ea77a1f2a&id=7ed36e13c8" target="_blank" rel="noopener noreferrer">Subscribe to Presentation Guru</a>
+      <button class="btn-pdf" id="btn-pdf" onclick="freePDF()">Download My Results PDF</button>
       <a class="btn-visit" href="https://www.presentation-guru.com" target="_blank" rel="noopener noreferrer">Visit Presentation Guru</a>
     </div>
+    <p class="pdf-privacy">We use your email to send you your results and to tell you about FFF Pro. <a href="/privacy" target="_blank" rel="noopener noreferrer">Privacy</a>.</p>
   </div>
 </section>
 
@@ -727,40 +726,12 @@ function nextQuestion(){
   if(currentQ===QUESTIONS.length-1){
     const f=QUESTIONS.findIndex(q=>!answers[q.id]);
     if(f!==-1){currentQ=f;renderQuestion();return;}
-    showScreen('screen-email');return;
+    if(typeof gtag!=='undefined')gtag('event','assessment_completed',{event_category:'FFF Assessment'});
+    showResults();return;
   }
   currentQ++;renderQuestion();
 }
 function prevQuestion(){if(currentQ>0){currentQ--;renderQuestion();}}
-
-const MC_ACTION='https://presentation-guru.us5.list-manage.com/subscribe/post?u=816f112ee06e3f52ea77a1f2a&id=7ed36e13c8';
-const MC_FIELD='EMAIL';
-
-function submitEmail(){
-  const email=document.getElementById('email-input').value.trim();
-  const err=document.getElementById('email-error');
-  const inp=document.getElementById('email-input');
-  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){inp.classList.add('error');err.classList.add('show');return;}
-  inp.classList.remove('error');err.classList.remove('show');
-  if(typeof gtag!=='undefined')gtag('event','assessment_completed',{event_category:'FFF Assessment'});
-
-  let called=false;
-  function goToResults(){if(called)return;called=true;showResults();}
-
-  const mcReady = MC_ACTION.indexOf('YOUR_MAILCHIMP')===-1;
-  if(mcReady){
-    const to=setTimeout(goToResults,4000);
-    try{
-      const url=MC_ACTION.replace('/post?','/post-json?')+'&'+MC_FIELD+'='+encodeURIComponent(email)+'&c=mc_'+Date.now();
-      const sc=document.createElement('script');
-      sc.onload=()=>{clearTimeout(to);goToResults();};
-      sc.onerror=()=>{clearTimeout(to);goToResults();};
-      sc.src=url;document.head.appendChild(sc);
-    }catch(e){clearTimeout(to);goToResults();}
-  } else {
-    goToResults();
-  }
-}
 
 function calcScores(){
   const dims={fit:[],focus:[],'flair-msg':[],'flair-del':[]};const subs={};
@@ -862,7 +833,7 @@ function proOffer(){
 var PRO_LIVE=true;
 function proPrefill(){
   if(PRO_LIVE||/[?&]pro=1(&|$)/.test(window.location.search)){document.getElementById('pro-card').style.display='block';document.getElementById('subscale-more').style.display='block';}
-  var e=document.getElementById('email-input');var n=document.getElementById('report-name');
+  var e=document.getElementById('pdf-email');var n=document.getElementById('report-name');
   if(e&&e.value)document.getElementById('pro-email').value=e.value.trim();
   if(n&&n.value)document.getElementById('pro-name').value=n.value.trim();
   var o=proOffer();
@@ -883,6 +854,26 @@ function updatePreparedFor(){
   else{line.textContent='';line.style.display='none';}
 }
 
+async function freePDF(){
+  var msg=document.getElementById('pdf-msg'),btn=document.getElementById('btn-pdf');
+  var email=document.getElementById('pdf-email').value.trim();
+  var name=document.getElementById('report-name').value.trim();
+  msg.textContent='';
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){msg.textContent='Please add a valid email address.';return;}
+  btn.disabled=true;var label=btn.textContent;btn.textContent='Preparing your PDF...';
+  try{
+    var res=await fetch('/api/free-report',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:name,email:email,answers:answers,marketing:document.getElementById('pdf-optin').checked})});
+    if(!res.ok){var out={};try{out=await res.json();}catch(e){}msg.textContent=out.error||'Your PDF could not be made. Please try again.';return;}
+    var blob=await res.blob(),url=URL.createObjectURL(blob),a=document.createElement('a');
+    a.href=url;a.download='FFF-Results'+(name?'-'+name.replace(/[^a-z0-9]+/gi,'-'):'')+'.pdf';
+    document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(url);},4000);
+    msg.style.color='#9be7a1';msg.textContent='Your PDF is downloading.';
+    var pe=document.getElementById('pro-email');if(pe&&!pe.value)pe.value=email;
+    var pn=document.getElementById('pro-name');if(pn&&!pn.value&&name)pn.value=name;
+    if(typeof gtag!=='undefined')gtag('event','free_pdf_downloaded',{event_category:'FFF Assessment'});
+  }catch(e){console.error(e);msg.textContent='Something went wrong. Please try again.';}
+  finally{btn.disabled=false;btn.textContent=label;}
+}
 function downloadPDF(){
   updatePreparedFor();
   // Set the suggested PDF filename from the name field, via the page title
