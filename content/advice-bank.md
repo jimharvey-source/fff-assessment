@@ -63,7 +63,7 @@ The last page sets out a 90-day plan built on your two priorities. Each subscale
 
 *High Fit, high Focus, high Flair*
 
-**What your profile says.** You are strong in all three areas. You prepare with the audience in mind, you say what needs saying without overloading people, and you present in a way that is memorable. That combination is rarer than it sounds.
+**What your profile says.** You are strong in all three areas. You prepare with the audience in mind, you say what needs saying without overloading people, and you present in a way that is memorable. Plenty of presenters rate themselves this way. Staying here takes deliberate practice.
 
 The risk at this level is repetition. A strong approach, run without variation, slowly becomes a habit. And habits, however effective, stop you noticing what could be better.
 
