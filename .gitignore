@@ -9,3 +9,7 @@ node_modules/
 .env*
 .vercel
 fff-pro-build/
+
+# Working notes and sample reports: keep on the Mac, off the live site
+FFF_Pro_GoLive.md
+samples/
