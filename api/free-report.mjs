@@ -36,12 +36,20 @@ export default async function handler(req, res) {
   // Record the registration. A storage failure must not cost the reader their PDF.
   const { values, missing } = readEnv(['SUPABASE_URL', 'SUPABASE_SERVICE_ROLE_KEY']);
   if (!missing.length) {
-    const { error } = await fffAdmin(values.SUPABASE_URL, values.SUPABASE_SERVICE_ROLE_KEY).from('runs').insert({
-      token: 'free_' + crypto.randomBytes(12).toString('base64url'),
+    const admin = fffAdmin(values.SUPABASE_URL, values.SUPABASE_SERVICE_ROLE_KEY);
+    const token = 'free_' + crypto.randomBytes(12).toString('base64url');
+    const { error } = await admin.from('runs').insert({
+      token,
       name: name || email, email, answers: body.answers, scoring,
       scoring_version: scoring.version, marketing_opt_in: marketing,
     });
     if (error) console.error('[free-report] Could not store run:', error.message);
+    // Link the anonymous research row to this run, if the browser saved one.
+    const responseId = typeof body.response_id === 'string' && /^[0-9a-f-]{36}$/i.test(body.response_id) ? body.response_id : null;
+    if (!error && responseId) {
+      const { error: linkError } = await admin.from('responses').update({ run_token: token }).eq('id', responseId).is('run_token', null);
+      if (linkError) console.error('[free-report] Could not link response', responseId, linkError.message);
+    }
   } else console.error('[free-report] Missing environment configuration:', missing.join(', '));
 
   await tagBuyer({ email, name, optIn: marketing, tag: 'FFF free PDF' });

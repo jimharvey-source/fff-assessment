@@ -51,7 +51,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Each of the four dimensions has a score out of 100. A score of 60 or above is a capital F: a strength you can rely on, and still develop. A score below 60 is a small f: an area where small changes and practice will pay back fastest. Your three letters, one each for Fit, Focus and Flair, give your profile: [code], [profile name]."
+          "text": "Each of the four dimensions has a score out of 100. A score of [threshold] or above is a capital F: a strength you can rely on, and still develop. A score below [threshold] is a small f: an area where small changes and practice will pay back fastest. Your three letters, one each for Fit, Focus and Flair, give your profile: [code], [profile name]."
         },
         {
           "type": "p",

@@ -102,6 +102,19 @@ body{font-family:'Barlow',sans-serif;background:var(--white);color:var(--black);
 .btn-results{width:100%;padding:15px;background:var(--red);color:var(--white);border:none;border-radius:2px;cursor:pointer;font-family:'Barlow Condensed',sans-serif;font-size:18px;font-weight:700;text-transform:uppercase;letter-spacing:0.08em;transition:background 0.2s;}
 .btn-results:hover{background:var(--red-dark);}
 .email-privacy{margin-top:14px;font-size:12px;color:var(--grey-mid);}
+/* CHECK AND BACKGROUND (fff-1.1) */
+#screen-check.active,#screen-background.active{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:60px 20px;background:var(--off-white);}
+.bg-card{text-align:left;max-width:560px;}
+.bg-card h2,.bg-card .badge{text-align:left;}
+.bg-card p{text-align:left;}
+.bg-field{margin-bottom:14px;}
+.bg-field label{display:block;font-size:13px;font-weight:600;margin-bottom:5px;}
+.bg-field select{width:100%;padding:11px 12px;border:1.5px solid var(--border);border-radius:2px;font-family:'Barlow',sans-serif;font-size:15px;background:var(--white);}
+.bg-field select:focus{border-color:var(--red);outline:none;}
+.bg-note{font-size:12px!important;color:var(--grey-text)!important;margin:6px 0 18px!important;line-height:1.55!important;}
+.bg-note a{color:var(--red);text-decoration:none;}
+.btn-link{display:block;margin:12px auto 0;background:none;border:0;color:var(--grey-text);font-family:'Barlow',sans-serif;font-size:14px;text-decoration:underline;cursor:pointer;}
+.score-pctile{margin-top:4px;font-size:11px;color:var(--grey-text);line-height:1.35;}
 
 /* RESULTS */
 .results-hero{background:var(--black);padding:56px 40px;position:relative;overflow:hidden;}
@@ -213,7 +226,7 @@ body{font-family:'Barlow',sans-serif;background:var(--white);color:var(--black);
 .pro-code-row button{background:var(--white);color:var(--black);border:0;font-family:'Barlow',sans-serif;font-weight:600;padding:11px 20px;cursor:pointer;border-radius:2px;}
 .pro-msg{display:none;margin-top:12px!important;color:#FF8A84!important;}
 @media print{.pro-card{display:none!important;}}
-@media print{#progress-bar-wrap,#screen-intro,#screen-questions,#screen-email,.results-cta{display:none!important;}.screen{display:block!important;}}
+@media print{#progress-bar-wrap,#screen-intro,#screen-questions,#screen-check,#screen-background,#screen-email,.results-cta{display:none!important;}.screen{display:block!important;}}
 @media(max-width:620px){
   .intro-hero,.intro-body,.q-body,.results-body{padding-left:18px;padding-right:18px;}
   .intro-pillars,.intro-meta{grid-template-columns:1fr;}
@@ -448,6 +461,33 @@ body{font-family:'Barlow',sans-serif;background:var(--white);color:var(--black);
   </div>
 </section>
 
+<section id="screen-check" class="screen">
+  <div class="email-card">
+    <div class="badge">A quick check</div>
+    <h2>You gave every statement the same answer</h2>
+    <p>That is fine if it is true. Most people find some statements fit them better than others, and your results will be more useful if your answers show it.</p>
+    <button class="btn-results" onclick="currentQ=0;showScreen('screen-questions');renderQuestion();">Review my answers</button>
+    <button class="btn-link" onclick="showScreen('screen-background')">Continue with these answers</button>
+  </div>
+</section>
+
+<section id="screen-background" class="screen">
+  <div class="email-card bg-card">
+    <div class="badge">Optional</div>
+    <h2>A little about you</h2>
+    <p>Six quick questions. They let us compare your results with presenters like you and keep improving the assessment.</p>
+    <div class="bg-field"><label for="bg-experience">How many presentations have you given?</label><select id="bg-experience"><option value="">Prefer not to say</option><option>Fewer than 50</option><option>51 to 100</option><option>101 to 150</option><option>151 to 200</option><option>More than 200</option></select></div>
+    <div class="bg-field"><label for="bg-role">Which best describes your role?</label><select id="bg-role"><option value="">Prefer not to say</option><option>Manager or executive</option><option>Professional</option><option>Sales or customer support</option><option>Service or support</option><option>Administrative or clerical</option><option>Operations or trades</option><option>Technician or specialist</option><option>Student</option><option>Other</option></select></div>
+    <div class="bg-field"><label for="bg-age_band">Your age</label><select id="bg-age_band"><option value="">Prefer not to say</option><option>16 to 24</option><option>25 to 34</option><option>35 to 44</option><option>45 to 50</option><option>Over 50</option></select></div>
+    <div class="bg-field"><label for="bg-gender">Gender</label><select id="bg-gender"><option value="">Prefer not to say</option><option>Female</option><option>Male</option><option>Another way</option></select></div>
+    <div class="bg-field"><label for="bg-english_first">Is English your first language?</label><select id="bg-english_first"><option value="">Prefer not to say</option><option>Yes</option><option>No</option></select></div>
+    <div class="bg-field"><label for="bg-region">Where are you based?</label><select id="bg-region"><option value="">Prefer not to say</option><option>Europe</option><option>North or Central America</option><option>South America</option><option>Asia</option><option>Middle East</option><option>Africa</option><option>Australia or New Zealand</option><option>Other</option></select></div>
+    <p class="bg-note">Every question is optional. We keep your answers to the assessment and these questions anonymously, without your name or email address, to improve the tool. <a href="/privacy" target="_blank" rel="noopener noreferrer">Privacy notice</a>.</p>
+    <button class="btn-results" onclick="showResults()">See my results</button>
+    <button class="btn-link" onclick="clearBackground();showResults()">Skip these questions</button>
+  </div>
+</section>
+
 <section id="screen-results" class="screen">
   <div class="results-hero">
     <div class="rlabel">Your FFF Profile</div>
@@ -458,10 +498,10 @@ body{font-family:'Barlow',sans-serif;background:var(--white);color:var(--black);
   </div>
   <div class="results-body">
     <div class="score-grid">
-      <div class="score-card"><div class="score-card-label fit">Fit</div><div class="score-card-num" id="r-fit-score">--</div><div class="score-card-max">score out of 100</div><div class="score-bar-wrap"><div class="score-bar fit" id="r-fit-bar"></div></div><div class="score-verdict" id="r-fit-verdict"></div></div>
-      <div class="score-card"><div class="score-card-label focus">Focus</div><div class="score-card-num" id="r-focus-score">--</div><div class="score-card-max">score out of 100</div><div class="score-bar-wrap"><div class="score-bar focus" id="r-focus-bar"></div></div><div class="score-verdict" id="r-focus-verdict"></div></div>
-      <div class="score-card"><div class="score-card-label flair-msg">Flair: Message</div><div class="score-card-num" id="r-flairmsg-score">--</div><div class="score-card-max">score out of 100</div><div class="score-bar-wrap"><div class="score-bar flair-msg" id="r-flairmsg-bar"></div></div><div class="score-verdict" id="r-flairmsg-verdict"></div></div>
-      <div class="score-card"><div class="score-card-label flair-del">Flair: Delivery</div><div class="score-card-num" id="r-flairdel-score">--</div><div class="score-card-max">score out of 100</div><div class="score-bar-wrap"><div class="score-bar flair-del" id="r-flairdel-bar"></div></div><div class="score-verdict" id="r-flairdel-verdict"></div></div>
+      <div class="score-card"><div class="score-card-label fit">Fit</div><div class="score-card-num" id="r-fit-score">--</div><div class="score-card-max">score out of 100</div><div class="score-bar-wrap"><div class="score-bar fit" id="r-fit-bar"></div></div><div class="score-verdict" id="r-fit-verdict"></div><div class="score-pctile" id="r-fit-pctile"></div></div>
+      <div class="score-card"><div class="score-card-label focus">Focus</div><div class="score-card-num" id="r-focus-score">--</div><div class="score-card-max">score out of 100</div><div class="score-bar-wrap"><div class="score-bar focus" id="r-focus-bar"></div></div><div class="score-verdict" id="r-focus-verdict"></div><div class="score-pctile" id="r-focus-pctile"></div></div>
+      <div class="score-card"><div class="score-card-label flair-msg">Flair: Message</div><div class="score-card-num" id="r-flairmsg-score">--</div><div class="score-card-max">score out of 100</div><div class="score-bar-wrap"><div class="score-bar flair-msg" id="r-flairmsg-bar"></div></div><div class="score-verdict" id="r-flairmsg-verdict"></div><div class="score-pctile" id="r-flairmsg-pctile"></div></div>
+      <div class="score-card"><div class="score-card-label flair-del">Flair: Delivery</div><div class="score-card-num" id="r-flairdel-score">--</div><div class="score-card-max">score out of 100</div><div class="score-bar-wrap"><div class="score-bar flair-del" id="r-flairdel-bar"></div></div><div class="score-verdict" id="r-flairdel-verdict"></div><div class="score-pctile" id="r-flairdel-pctile"></div></div>
     </div>
     <div class="profile-section"><h3 id="r-profile-heading">Your Profile</h3><div id="r-profile-text"></div></div>
     <div class="section-heading">All Eight Profiles</div>
@@ -500,7 +540,7 @@ body{font-family:'Barlow',sans-serif;background:var(--white);color:var(--black);
   <div class="results-body" style="max-width:900px;margin:0 auto;padding:0 40px 48px;">
     <div class="results-methodology">
       <p><strong>About this assessment.</strong> The FFF Presentation Skills Assessment is a self-report development tool designed to support reflection and professional growth. Your results reflect your own perceptions at the time of taking. They are not a fixed or clinical verdict.</p>
-      <p>The tool is in active development. It draws on more than 30 years of presentation coaching practice and the Fit, Focus and Flair competency framework. It has not yet been through formal psychometric validation. Results should be used as a starting point for development, not as a definitive measure of ability.</p>
+      <p>The tool is in active development. It draws on more than 30 years of presentation coaching practice and the Fit, Focus and Flair competency framework. A score of 70 or more counts as a strength. Comparisons are with 439 presenters who took an earlier version on Presentation Guru between 2021 and 2026. In that group the questions held together well and scores rose with presenting experience. The tool has not yet been checked against how other people rate the presenters who take it, so use your results as a starting point for development.</p>
       <p>The tool is not intended for use in recruitment, selection, or performance management. If you are a researcher or practitioner interested in collaborating on validation work, contact jim.harvey@themessagebusiness.com</p>
     </div>
   </div>
@@ -682,6 +722,14 @@ const PRACTICE={
 
 let answers={}, currentQ=0;
 
+// fff-1.1 (December 2026). Keep in step with lib/scoring.mjs and lib/norms.json.
+const THRESHOLD=70;
+// Percentage of 439 earlier respondents scoring below each score from 0 to 100.
+const NORMS={"fit":[0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,3,3,3,4,4,4,5,6,7,7,9,10,12,13,15,15,17,20,25,25,27,32,36,38,38,41,44,47,51,51,55,60,64,67,67,71,74,78,80,80,82,86,87,89,89,90,93,95,96,96,97,98,99,99,99,100,100],"focus":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,3,4,4,5,5,6,6,8,8,10,12,12,16,16,18,18,20,20,25,31,31,34,34,37,37,41,48,48,53,53,61,61,66,66,69,73,73,77,77,82,82,84,84,87,89,89,91,91,93,93,95,97,97,98,98],"flair-msg":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,1,1,1,2,2,2,3,3,3,4,4,5,5,5,6,6,6,8,8,8,11,11,11,14,14,18,18,18,23,23,23,31,31,31,37,37,45,45,45,52,52,52,62,62,62,69,69,69,74,74,78,78,78,84,84,84,88,88,88,91,91,94,94,94,96,96,96],"flair-del":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,3,3,3,3,3,3,4,4,4,5,6,6,7,8,9,9,12,13,13,14,17,17,19,22,22,25,28,28,31,35,35,39,42,42,47,51,51,53,58,62,62,65,69,69,72,73,73,75,77,77,80,82,82,84,86,86,90,93,93,94,95,95,97],"flair":[0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,3,3,3,4,4,6,6,8,8,9,10,12,12,14,15,18,18,21,23,25,28,32,35,36,38,41,44,46,49,50,54,59,60,63,65,68,71,72,73,76,78,79,80,82,83,85,89,90,91,93,94,94,95,96,97,97]};
+const NORM_N=439;
+function percentile(dim,score){const t=NORMS[dim];return t?t[Math.max(0,Math.min(100,Math.round(score)))]:null;}
+function pctileText(p){if(p===null||p===undefined)return '';return p>=10?'Higher than '+p+'% of presenters':'Most room to grow among presenters';}
+
 function showScreen(id){document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));var el=document.getElementById(id);el.classList.add('active');requestAnimationFrame(function(){requestAnimationFrame(function(){window.scrollTo({top:0,behavior:'smooth'});el.scrollIntoView({behavior:'smooth',block:'start'});});});}
 function updateProgressBar(){document.getElementById('progress-bar').style.width=Math.round((Object.keys(answers).length/QUESTIONS.length)*100)+'%';}
 function startAssessment(){
@@ -727,7 +775,8 @@ function nextQuestion(){
     const f=QUESTIONS.findIndex(q=>!answers[q.id]);
     if(f!==-1){currentQ=f;renderQuestion();return;}
     if(typeof gtag!=='undefined')gtag('event','assessment_completed',{event_category:'FFF Assessment'});
-    showResults();return;
+    const vals=QUESTIONS.map(q=>answers[q.id]);
+    showScreen(vals.every(v=>v===vals[0])?'screen-check':'screen-background');return;
   }
   currentQ++;renderQuestion();
 }
@@ -739,21 +788,24 @@ function calcScores(){
   const pct=arr=>Math.round((arr.reduce((a,b)=>a+(b-1),0)/(arr.length*4))*100);
   const fitP=pct(dims.fit),focusP=pct(dims.focus),fmP=pct(dims['flair-msg']),fdP=pct(dims['flair-del']);
   const flairP=Math.round((fmP+fdP)/2);
-  const key=(fitP>=60?'F':'f')+(focusP>=60?'F':'f')+(flairP>=60?'F':'f');
+  const key=(fitP>=THRESHOLD?'F':'f')+(focusP>=THRESHOLD?'F':'f')+(flairP>=THRESHOLD?'F':'f');
   const subScores={};Object.entries(subs).forEach(([n,d])=>{subScores[n]={dim:d.dim,pct:pct(d.scores)};});
-  return{fitP,focusP,fmP,fdP,key,subScores};
+  const pctiles={fit:percentile('fit',fitP),focus:percentile('focus',focusP),flairmsg:percentile('flair-msg',fmP),flairdel:percentile('flair-del',fdP)};
+  return{fitP,focusP,fmP,fdP,key,subScores,pctiles};
 }
 
 function showResults(){
   const s=calcScores();const prof=PROFILES[s.key]||PROFILES.fff;
   showScreen('screen-results');
+  saveResponse();
   proPrefill();
   if(typeof gtag!=='undefined')gtag('event','results_viewed',{event_category:'FFF Assessment',event_label:s.key});
   document.getElementById('r-type-name').textContent=prof.name;
   document.getElementById('r-profile-tag').textContent=prof.tag;
   const setCard=(id,pct,cls)=>{
     document.getElementById('r-'+id+'-score').textContent=pct+'%';
-    const v=document.getElementById('r-'+id+'-verdict');v.textContent=pct>=60?'Strength':'Development area';v.className='score-verdict '+(pct>=60?'high':'low');
+    const v=document.getElementById('r-'+id+'-verdict');v.textContent=pct>=THRESHOLD?'Strength':'Development area';v.className='score-verdict '+(pct>=THRESHOLD?'high':'low');
+    document.getElementById('r-'+id+'-pctile').textContent=pctileText(s.pctiles[id]);
     setTimeout(()=>{document.getElementById('r-'+id+'-bar').style.width=pct+'%';},300);
   };
   setCard('fit',s.fitP);setCard('focus',s.focusP);setCard('flairmsg',s.fmP);setCard('flairdel',s.fdP);
@@ -778,6 +830,21 @@ function showResults(){
   setTimeout(()=>{document.querySelectorAll('.subscale-bar-fill').forEach(el=>{el.style.width=el.dataset.pct+'%';});},400);
 }
 
+// ---- Research copy: every completed assessment, anonymously (fff-1.1) ----
+// No name or email. The results never wait on this, and a failure is quiet:
+// it costs one research row, never the reader's results.
+const BG_FIELDS=['experience','role','age_band','gender','english_first','region'];
+function readBackground(){const b={};BG_FIELDS.forEach(f=>{const el=document.getElementById('bg-'+f);if(el&&el.value)b[f]=el.value;});return b;}
+function clearBackground(){BG_FIELDS.forEach(f=>{const el=document.getElementById('bg-'+f);if(el)el.value='';});}
+var responsePromise=null;
+function saveResponse(){
+  if(responsePromise)return responsePromise;
+  responsePromise=fetch('/api/save-response',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({answers:answers,background:readBackground()})})
+    .then(r=>r.ok?r.json():null).then(out=>out&&out.id?out.id:null)
+    .catch(e=>{console.error('save-response',e);return null;});
+  return responsePromise;
+}
+
 // ---- FFF Pro: store the run, then pay or use a programme code ----------
 var proToken=null, proTokenKey=null;
 function proMsg(t){var m=document.getElementById('pro-msg');m.textContent=t||'';m.style.display=t?'block':'none';}
@@ -789,7 +856,8 @@ async function proRun(){
   if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){proMsg('Please add a valid email address.');return null;}
   var key=name+'|'+email+'|'+document.getElementById('pro-optin').checked;
   if(proToken&&proTokenKey===key)return proToken;
-  var res=await fetch('/api/create-run',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:name,email:email,answers:answers,marketing:document.getElementById('pro-optin').checked})});
+  var responseId=null;try{responseId=await Promise.race([saveResponse(),new Promise(r=>setTimeout(()=>r(null),3000))]);}catch(e){}
+  var res=await fetch('/api/create-run',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:name,email:email,answers:answers,marketing:document.getElementById('pro-optin').checked,response_id:responseId})});
   var out={};try{out=await res.json();}catch(e){}
   if(!res.ok){proMsg(out.error||'Your answers could not be saved. Please try again.');return null;}
   proToken=out.token;proTokenKey=key;return proToken;
@@ -862,7 +930,8 @@ async function freePDF(){
   if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){msg.textContent='Please add a valid email address.';return;}
   btn.disabled=true;var label=btn.textContent;btn.textContent='Preparing your PDF...';
   try{
-    var res=await fetch('/api/free-report',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:name,email:email,answers:answers,marketing:document.getElementById('pdf-optin').checked})});
+    var responseId=null;try{responseId=await Promise.race([saveResponse(),new Promise(r=>setTimeout(()=>r(null),3000))]);}catch(e){}
+    var res=await fetch('/api/free-report',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:name,email:email,answers:answers,marketing:document.getElementById('pdf-optin').checked,response_id:responseId})});
     if(!res.ok){var out={};try{out=await res.json();}catch(e){}msg.textContent=out.error||'Your PDF could not be made. Please try again.';return;}
     var blob=await res.blob(),url=URL.createObjectURL(blob),a=document.createElement('a');
     a.href=url;a.download='FFF-Results'+(name?'-'+name.replace(/[^a-z0-9]+/gi,'-'):'')+'.pdf';

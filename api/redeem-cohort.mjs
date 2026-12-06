@@ -95,6 +95,10 @@ export default async function handler(req, res) {
       return res.status(500).json({ error: 'Could not unlock the report. Please try again.' });
     }
 
+    // Tag the anonymous research row with the programme, for before and after.
+    const { error: tagError } = await admin.from('responses').update({ cohort_code: code }).eq('run_token', token);
+    if (tagError) console.error('[cohort] Could not tag response with programme:', tagError.message);
+
     await tagBuyer({ email: run.email, name: run.name, optIn: run.marketing_opt_in, tag: 'FFF Pro programme' });
     console.log('[cohort] Redeemed', code, 'order', orderId, '(' + row.label + ')');
     return res.status(200).json({ url: `${SITE_URL}/pro-report.html?session_id=${encodeURIComponent(orderId)}`, label: row.label });

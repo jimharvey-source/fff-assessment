@@ -52,5 +52,13 @@ export default async function handler(req, res) {
     return res.status(500).json({ error: 'Could not save your answers. Please try again.' });
   }
 
+  // Link the anonymous research row to this run, if the browser saved one.
+  // A failure here costs the research link only, never the sale.
+  const responseId = typeof body.response_id === 'string' && /^[0-9a-f-]{36}$/i.test(body.response_id) ? body.response_id : null;
+  if (responseId) {
+    const { error: linkError } = await admin.from('responses').update({ run_token: token }).eq('id', responseId).is('run_token', null);
+    if (linkError) console.error('[create-run] Could not link response', responseId, linkError.message);
+  }
+
   return res.status(200).json({ token, key: scoring.key, profileName: scoring.profileName });
 }
