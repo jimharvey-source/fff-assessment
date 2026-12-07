@@ -1,5 +1,5 @@
 {
- "note": "Suggested reading pool, tagged to the 60 statements in lib/items.json. Built 7 December 2026 from the Presentation Guru, Manner of Speaking and jim-harvey.com archives; awaiting Jim's approval.",
+ "note": "Suggested reading pool, tagged to the 60 statements in lib/items.json. Built 7 December 2026 from the Presentation Guru, Manner of Speaking and jim-harvey.com archives. Approved by Jim, 7 December 2026.",
  "articles": {
   "MoS:44191": {
    "title": "A lesson for public speakers from an umbrella",
@@ -137,7 +137,7 @@
     11,
     10
    ],
-   "why": "Seeing yourself on video is the fastest way to find out how you really come across."
+   "why": "Watch yourself on video. Get over the shock, then watch as an audience member and notice how you make them feel."
   },
   "PG:7481": {
    "title": "Fixed with Gold - the Painful Lessons That Help the Presenter Grow",
@@ -386,17 +386,6 @@
    ],
    "why": "Einstein's test: if you can't explain it simply, you don't understand it well enough. How to start."
   },
-  "JH:einstein-on-explaining-a-complex-concept": {
-   "title": "How to explain a complex idea: a lesson from Einstein",
-   "url": "https://jim-harvey.com/blog/einstein-on-explaining-a-complex-concept",
-   "author": "Jim Harvey",
-   "site": "jim-harvey.com",
-   "items": [
-    21,
-    37
-   ],
-   "why": "Einstein, a blind friend and a glass of milk. How to explain something complicated."
-  },
   "PG:1122": {
    "title": "Ethos, Pathos, Logos - The Three Pillars of Rhetoric",
    "url": "https://www.presentation-guru.com/ethos-pathos-logos-the-three-pillars-of-rhetoric/",
@@ -407,17 +396,6 @@
     35
    ],
    "why": "Aristotle's three pillars of persuasion: credibility, emotion and logic, and how to balance them."
-  },
-  "MoS:45463": {
-   "title": "The Three Rhetorical Musketeers",
-   "url": "https://mannerofspeaking.org/2025/02/09/the-three-rhetorical-musketeers-2/",
-   "author": "John Zimmer",
-   "site": "Manner of Speaking",
-   "items": [
-    22,
-    35
-   ],
-   "why": "Ethos, pathos and logos: the three rhetorical musketeers, and how they work together."
   },
   "JH:how-to-structure-a-speech-or-presentation": {
    "title": "How to structure a speech or presentation",
@@ -637,16 +615,6 @@
     33
    ],
    "why": "Six tips from John and Jim for visual aids that support your message."
-  },
-  "JH:choosing-fonts-for-presentation-slides": {
-   "title": "How to choose fonts for presentation slides",
-   "url": "https://jim-harvey.com/blog/choosing-fonts-for-presentation-slides",
-   "author": "Jim Harvey",
-   "site": "jim-harvey.com",
-   "items": [
-    33
-   ],
-   "why": "Your font speaks before you do. A few rules for choosing well."
   },
   "JH:how-to-use-bullet-points-in-presentation-slides": {
    "title": "How to use bullet points in presentation slides",
@@ -1035,17 +1003,6 @@
     54
    ],
    "why": "Charisma is what you do, not who you are. Actions anyone can learn."
-  },
-  "MoS:1413": {
-   "title": "Look this way, please",
-   "url": "https://mannerofspeaking.org/2009/11/14/eyes-look-this-way/",
-   "author": "John Zimmer",
-   "site": "Manner of Speaking",
-   "items": [
-    56,
-    55
-   ],
-   "why": "Make the people in your pictures look at your words, and the audience looks too."
   },
   "MoS:45578": {
    "title": "Movement on stage emphasizes an idea",
