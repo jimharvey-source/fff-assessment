@@ -621,12 +621,12 @@ Each subscale page runs under the four locked headers. What this measures and Wh
 
 **A story from the book.** A senior manager at a law firm had to lift a team of fifty after months of hard work and little progress. Her draft was careful, thorough and accurate, and it was going to move nobody. We talked it through, and in conversation she said: "It is like one of those Roman slave ships, except there are twenty slave masters banging different drums, and we are all rowing in different directions." We both laughed. That line became her opening, followed by: "We are not slaves, and today I am going to show you how we turn this ship around." Her best line was never in the draft. It came out when she said the story out loud.
 
-**Try this now.** From Workbook Tool 5: The Soundbite.
+**Try this now.** From Workbook Tool 14: Test the Draft.
 
-1. Tell the story out loud to someone who will be in the room, or someone like them.
-2. Ask them to play it back to you. Write down the words they use.
-3. Choose the one line you want them to repeat to a colleague who was not there. Short, specific and slightly unexpected.
-4. Change the draft wherever they looked lost, then test it again.
+1. Before you build any slides, run the first two minutes out loud to a trusted colleague. Ask one question: "What is the one thing I should change?" Then change it.
+2. Tell the whole story to someone who knows little about your subject. Where they look lost, the audience will be lost too.
+3. Ask whether the most senior person in the room could repeat back, in their own words, why your proposal matters. If not, test it again.
+4. Ask "So what?" after every claim. If you cannot answer in a sentence, fix the claim or cut it.
 
 **Further reading.**
 
@@ -775,12 +775,12 @@ Each subscale page runs under the four locked headers. What this measures and Wh
 
 **A story from the book.** Here is a business story in sixty words. "A client came to us with a pricing problem. They had cut their rates three times in two years trying to hold market share. Each cut cost them margin. None of them held the share. We helped them stop cutting and start differentiating. Twelve months later their margin was back and their retention was higher than before the first cut." A situation, a problem, an action and a result. It does more work than any chart on pricing strategy, in a fraction of the space. Every presentation you give has a story like this somewhere in it. Find it, and tell it.
 
-**Try this now.** From Chapter Four, Section One: The story that makes the point stick.
+**Try this now.** From Workbook Tool 15: Questions by Design.
 
-1. Choose one real example that makes your central argument concrete.
-2. Write it as a situation, a problem, an action and a result.
-3. Keep it under two minutes out loud, or about sixty words on paper.
-4. Say in one sentence which point it proves. If you cannot, choose another story.
+1. Write one opening question that hands control to the room: which of the things we will cover matters most to you?
+2. Write one specific question for the end of each act. Did I get that right? Is that clear? What would you add?
+3. After each question, give people time. Let them think or write before you expect an answer.
+4. Ask, then stop. Wait three seconds after they finish before you speak.
 
 **Further reading.**
 
