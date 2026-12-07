@@ -41,7 +41,7 @@ The order matters. Fit comes first because everything else depends on it. Focus 
 
 Each of the four dimensions has a score out of 100. A score of [threshold] or above is a capital F: a strength you can rely on, and still develop. A score below [threshold] is a small f: an area where small changes and practice will pay back fastest. Your three letters, one each for Fit, Focus and Flair, give your profile: \[code\], \[profile name\].
 
-Under the four dimensions sit fifteen subscales. Each is a specific habit, such as defining the objective or using your voice with skill. The report ranks all fifteen, from the one with the most to gain to your strongest suit. The two at the top of that list are your development priorities. Each gets its own page, or two where it needs them: what the score means, a note written for you, a principle to hold on to, and five things to practise.
+Under the four dimensions sit fifteen subscales. Each is a specific habit, such as defining the objective or using your voice with skill. The report ranks all fifteen, from the one with the most to gain to your strongest suit. The two at the top of that list are your development priorities. Each gets its own page, or two where it needs them: what the score means, specific feedback for you, a principle to hold on to, and five things to practise.
 
 Three things to keep in mind.&#32;
 
