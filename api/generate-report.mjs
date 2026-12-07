@@ -66,7 +66,7 @@ export default async function handler(req, res) {
     token = order.token;
   }
 
-  const { data: run, error: runError } = await admin.from('runs').select('name, scoring, narrative, created_at').eq('token', token).maybeSingle();
+  const { data: run, error: runError } = await admin.from('runs').select('name, answers, scoring, narrative, created_at').eq('token', token).maybeSingle();
   if (runError || !run) {
     console.error('[report] Run lookup failed:', runError?.message || 'no row', token);
     return res.status(500).json({ error: 'Your answers could not be found. Please email jim.harvey@themessagebusiness.com.' });
@@ -83,14 +83,14 @@ export default async function handler(req, res) {
   const firstName = run.name.split(/\s+/)[0];
   let personal = run.narrative;
   if (!personal) {
-    personal = await writePersonal(run.scoring, firstName, { apiKey: process.env.ANTHROPIC_API_KEY, model: process.env.ANTHROPIC_MODEL || 'claude-haiku-4-5' });
+    personal = await writePersonal(run.scoring, firstName, { apiKey: process.env.ANTHROPIC_API_KEY, model: process.env.ANTHROPIC_MODEL, answers: run.answers, content: CONTENT });
     const { error } = await admin.from('runs').update({ narrative: personal }).eq('token', token);
     if (error) console.error('[report] Could not store narrative:', error.message);
   }
 
   let pdf;
   try {
-    pdf = await renderReport({ name: run.name, scoring: run.scoring, content: CONTENT, personal, storyUrl: STORY_URL, date: ukDate(new Date(run.created_at)) });
+    pdf = await renderReport({ name: run.name, scoring: run.scoring, content: CONTENT, personal, storyUrl: STORY_URL, date: ukDate(new Date(run.created_at)), answers: run.answers });
   } catch (e) {
     console.error('[report] Render failed:', e?.stack || e);
     return res.status(500).json({ error: 'The report could not be built. Please try again in a minute.' });

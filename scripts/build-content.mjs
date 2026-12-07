@@ -63,6 +63,17 @@ const preface = sections(find('Preface')[0].body, 3).map(s => ({
 }));
 if (preface.length !== 4) errors.push(`preface has ${preface.length} pages, expected 4`);
 
+// ---- your report in context (fff-1.2) ---------------------------------
+// One band per reader, plus two notes. "### Band. Headline" then paragraphs.
+const context = {};
+for (const s of sections((find('Your report in context')[0] || { body: '' }).body, 3)) {
+  const m = s.title.match(/^([^.]+)\.\s*(.*)$/);
+  const key = (m ? m[1] : s.title).trim().toLowerCase();
+  context[key] = { headline: m && m[2] ? m[2].trim() : '', paras: paras(s.body).map(p => strip(p.replace(/\n/g, ' '))) };
+}
+for (const k of ['highly skilled', 'strong', 'mixed', 'developing', 'even scores', 'why these two'])
+  if (!context[k]?.paras?.length) errors.push(`report in context: "${k}" missing`);
+
 // ---- profiles --------------------------------------------------------
 const profiles = {};
 for (const part of find('Profile pages')) {
@@ -160,7 +171,7 @@ if (Object.keys(subscales).length !== 15) errors.push(`${Object.keys(subscales).
 const planBlocks = blocks(find('Your 90-day plan')[0].body).slice(1);   // drop the editor's note
 const nextBlocks = blocks(find('What next')[0].body).slice(1);
 
-const content = { builtAt: new Date().toISOString(), preface, profiles, subscales, plan: planBlocks, next: nextBlocks };
+const content = { builtAt: new Date().toISOString(), preface, context, profiles, subscales, plan: planBlocks, next: nextBlocks };
 
 // The report's voice rules, checked on every line Jim approved.
 const all = JSON.stringify(content);

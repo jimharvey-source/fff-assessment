@@ -57,6 +57,42 @@ Then pick your next real presentation, however small, and apply the one thing yo
 
 The last page sets out a 90-day plan built on your two priorities. Each subscale page names the chapter of the accompanying book, Fit, Focus and Flair that goes deeper, and the workbook exercise to practise it. If your priorities sit in building the story, StoryMachine will help you build your next one. Your link is on the last page.
 
+## Your report in context
+
+The first page after the cover. The report picks one of the four bands from the reader's scores, fills the square brackets, and adds the reader's strongest habits, two priorities and their own answers underneath. \[Strengths\] names the reader's capital-F dimensions, \[growth\] the small-f ones, \[lowest\] the reader's lowest percentile across the four dimensions and \[overall\] the average of the four.
+
+### Highly skilled. An experienced and skilled presenter
+
+&#91;Name\], you have scored very highly. On every dimension you score higher than [lowest]% of the [n] presenters in our comparison group. You are an experienced and skilled presenter.
+
+So for you, this report is about sharpening. At this level the gains come from small areas: the ones you already know about, and the ones your audiences tell you about. Your two priorities below are the place to start.
+
+### Strong. A strong all-round presenter
+
+&#91;Name\], your scores clear the bar on Fit, Focus and Flair. Overall you score higher than about [overall]% of the [n] presenters in our comparison group.
+
+At this level the gains come from a few habits done more deliberately. Your two priorities below show you which ones, and the rest of the report shows you how.
+
+### Mixed. Strong in places, with clear room to grow
+
+&#91;Name\], you have real strengths in [strengths], and the most to gain in [growth]. Overall you score higher than about [overall]% of the [n] presenters in our comparison group.
+
+That shape is useful. You already have something to build on, and your two priorities below are the place to start.
+
+### Developing. Plenty to gain, and quickly
+
+&#91;Name\], your scores sit below the line on Fit, Focus and Flair. Most people who present start here. This assessment measures habits, and habits can be learned.
+
+The gains at this stage come quickly. Start with your two priorities below: a small change there will show in your next presentation.
+
+### Even scores
+
+Your fifteen scores sit within [spread] of each other. With scores this even, your two priorities mark where to start, and the habits just below them on the list are close behind.
+
+### Why these two
+
+These are your two lowest scores. Where two habits tie, the report puts first the one where you sit lower against other presenters.
+
 ## Profile pages, part 1
 
 ### FFF. The Complete Presenter
@@ -669,7 +705,7 @@ Each subscale page runs under the four locked headers. What this measures and Wh
 2. Find the metaphor in the words the audience uses about itself, and build on it.
 3. Replace every "hopefully" with "if... then". Audiences respond to certainty.
 4. Use rhythm. Group your strongest ideas in threes, and give the third the most weight.
-5. Test any quotation against three questions: is it relevant, does it resonate, can people repeat it? If it fails one, leave it out.
+5. Test any quotation against three questions: is it relevant, does it move people, can they repeat it? If it fails one, leave it out.
 
 *Below 60.*
 

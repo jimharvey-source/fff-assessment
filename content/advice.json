@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-22T11:02:20.752Z",
+  "builtAt": "2026-12-07T06:32:26.741Z",
   "preface": [
     {
       "title": "Your report",
@@ -89,6 +89,48 @@
       ]
     }
   ],
+  "context": {
+    "highly skilled": {
+      "headline": "An experienced and skilled presenter",
+      "paras": [
+        "[Name], you have scored very highly. On every dimension you score higher than [lowest]% of the [n] presenters in our comparison group. You are an experienced and skilled presenter.",
+        "So for you, this report is about sharpening. At this level the gains come from small areas: the ones you already know about, and the ones your audiences tell you about. Your two priorities below are the place to start."
+      ]
+    },
+    "strong": {
+      "headline": "A strong all-round presenter",
+      "paras": [
+        "[Name], your scores clear the bar on Fit, Focus and Flair. Overall you score higher than about [overall]% of the [n] presenters in our comparison group.",
+        "At this level the gains come from a few habits done more deliberately. Your two priorities below show you which ones, and the rest of the report shows you how."
+      ]
+    },
+    "mixed": {
+      "headline": "Strong in places, with clear room to grow",
+      "paras": [
+        "[Name], you have real strengths in [strengths], and the most to gain in [growth]. Overall you score higher than about [overall]% of the [n] presenters in our comparison group.",
+        "That shape is useful. You already have something to build on, and your two priorities below are the place to start."
+      ]
+    },
+    "developing": {
+      "headline": "Plenty to gain, and quickly",
+      "paras": [
+        "[Name], your scores sit below the line on Fit, Focus and Flair. Most people who present start here. This assessment measures habits, and habits can be learned.",
+        "The gains at this stage come quickly. Start with your two priorities below: a small change there will show in your next presentation."
+      ]
+    },
+    "even scores": {
+      "headline": "",
+      "paras": [
+        "Your fifteen scores sit within [spread] of each other. With scores this even, your two priorities mark where to start, and the habits just below them on the list are close behind."
+      ]
+    },
+    "why these two": {
+      "headline": "",
+      "paras": [
+        "These are your two lowest scores. Where two habits tie, the report puts first the one where you sit lower against other presenters."
+      ]
+    }
+  },
   "profiles": {
     "FFF": {
       "code": "FFF",
@@ -820,7 +862,7 @@
           "Find the metaphor in the words the audience uses about itself, and build on it.",
           "Replace every \"hopefully\" with \"if... then\". Audiences respond to certainty.",
           "Use rhythm. Group your strongest ideas in threes, and give the third the most weight.",
-          "Test any quotation against three questions: is it relevant, does it resonate, can people repeat it? If it fails one, leave it out."
+          "Test any quotation against three questions: is it relevant, does it move people, can they repeat it? If it fails one, leave it out."
         ],
         "low": [
           "Take your key message and write it in plain English. Read it aloud. If you would never say it in conversation, rewrite it.",
