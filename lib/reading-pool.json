@@ -1,0 +1,1125 @@
+{
+ "note": "Suggested reading pool, tagged to the 60 statements in lib/items.json. Built 7 December 2026 from the Presentation Guru, Manner of Speaking and jim-harvey.com archives; awaiting Jim's approval.",
+ "articles": {
+  "MoS:44191": {
+   "title": "A lesson for public speakers from an umbrella",
+   "url": "https://mannerofspeaking.org/2022/05/31/gucci-umbrella/",
+   "author": "John Zimmer",
+   "site": "Manner of Speaking",
+   "items": [
+    1,
+    7
+   ],
+   "why": "A very expensive umbrella and a lesson in knowing your audience before you speak."
+  },
+  "PG:12476": {
+   "title": "Influencing Strategy - The Overton Window",
+   "url": "https://www.presentation-guru.com/influencing-strategy-the-overton-window/",
+   "author": "Jim Harvey",
+   "site": "Presentation Guru",
+   "items": [
+    22,
+    2,
+    12
+   ],
+   "why": "Every presentation argues for something. How to move an audience one step at a time from where they are."
+  },
+  "PG:1226": {
+   "title": "So You Speak English - What If Your Audience Doesn't?",
+   "url": "https://www.presentation-guru.com/so-you-speak-english-what-if-your-audience-doesnt/",
+   "author": "Jim Harvey",
+   "site": "Presentation Guru",
+   "items": [
+    52,
+    6,
+    3
+   ],
+   "why": "Why native speakers are often hardest to follow, and how to speak so an international audience understands you."
+  },
+  "PG:9778": {
+   "title": "3 Habits That Will Take Your Presentation Skills to the Next Level",
+   "url": "https://www.presentation-guru.com/3-habits-that-will-take-your-presentation-skills-to-the-next-level/",
+   "author": "Jim Harvey",
+   "site": "Presentation Guru",
+   "items": [
+    4,
+    39
+   ],
+   "why": "Three habits that lift a good presenter: a strong story, simple visuals and real connection with the room."
+  },
+  "PG:7542": {
+   "title": "How Can You Improve Your Sales? Ask These Questions",
+   "url": "https://www.presentation-guru.com/how-can-you-improve-your-sales-ask-these-questions/",
+   "author": "Andy Twomey",
+   "site": "Presentation Guru",
+   "items": [
+    1,
+    5
+   ],
+   "why": "Sales is an iceberg, not a mountain. The questions that uncover what your audience needs before you pitch."
+  },
+  "PG:10592": {
+   "title": "The Ricky Gervais Lesson - If You're Going to Offend, Do It on Purpose",
+   "url": "https://www.presentation-guru.com/the-ricky-gervais-lesson-if-youre-going-to-offend-do-it-on-purpose/",
+   "author": "Jim Harvey",
+   "site": "Presentation Guru",
+   "items": [
+    13,
+    6
+   ],
+   "why": "Know your audience well enough that any offence is a choice, never an accident."
+  },
+  "PG:7902": {
+   "title": "10 Tips for Setting Up on the Day",
+   "url": "https://www.presentation-guru.com/10-tips-for-setting-up-on-the-day/",
+   "author": "Jim Harvey",
+   "site": "Presentation Guru",
+   "items": [
+    7,
+    55
+   ],
+   "why": "Most problems on the day can be prevented. Ten checks for the room, the kit and the people."
+  },
+  "PG:8763": {
+   "title": "What's the One Thing That Will Make You a Better Communicator?",
+   "url": "https://www.presentation-guru.com/whats-the-one-thing-that-will-make-you-a-better-communicator/",
+   "author": "Jim Harvey",
+   "site": "Presentation Guru",
+   "items": [
+    59,
+    4
+   ],
+   "why": "Paul knew his stuff and still lost the room. The one change that would have saved him."
+  },
+  "PG:7871": {
+   "title": "Sawubona: 'See' Your Audience",
+   "url": "https://www.presentation-guru.com/sawubona-see-your-audience/",
+   "author": "John Zimmer",
+   "site": "Presentation Guru",
+   "items": [
+    2,
+    4,
+    59
+   ],
+   "why": "Approach every talk by asking how you can help the people in front of you."
+  },
+  "PG:7530": {
+   "title": "Fixed with Gold - 3 More Painful Lessons That Help the Presenter Grow",
+   "url": "https://www.presentation-guru.com/fixed-with-gold-3-more-painful-lessons-that-help-the-presenter-grow/",
+   "author": "Jim Harvey",
+   "site": "Presentation Guru",
+   "items": [
+    8,
+    11
+   ],
+   "why": "Three more of Jim's own howlers on stage, and what each one taught him."
+  },
+  "PG:7663": {
+   "title": "The Three Dimensions of Feedback: Poison, Chocolate and Lemon",
+   "url": "https://www.presentation-guru.com/the-three-dimensions-of-feedback-poison-chocolate-and-lemon/",
+   "author": "Florian Mueck",
+   "site": "Presentation Guru",
+   "items": [
+    9,
+    11,
+    10,
+    30
+   ],
+   "why": "Not all feedback helps. How to give and ask for feedback that makes a speaker better."
+  },
+  "PG:2884": {
+   "title": "The Easiest (And Most Effective) Way to See How You Really Present",
+   "url": "https://www.presentation-guru.com/the-easiest-and-most-effective-way-to-see-how-you-really-present/",
+   "author": "Chad Jardin",
+   "site": "Presentation Guru",
+   "items": [
+    9,
+    11,
+    10
+   ],
+   "why": "Seeing yourself on video is the fastest way to find out how you really come across."
+  },
+  "PG:7481": {
+   "title": "Fixed with Gold - the Painful Lessons That Help the Presenter Grow",
+   "url": "https://www.presentation-guru.com/fixed-with-gold-the-painful-lessons-that-help-the-presenter-grow/",
+   "author": "Jim Harvey",
+   "site": "Presentation Guru",
+   "items": [
+    8,
+    11
+   ],
+   "why": "You learn most when you fall. Three times Jim got it badly wrong, and the lessons he took away."
+  },
+  "PG:12332": {
+   "title": "How to get over 'Impostor Syndrome' when you're presenting",
+   "url": "https://www.presentation-guru.com/how-to-get-over-impostor-syndrome-when-youre-presenting/",
+   "author": "Jim Harvey",
+   "site": "Presentation Guru",
+   "items": [
+    58,
+    8
+   ],
+   "why": "Everyone feels like a fraud sometimes. Practical ways to quiet the voice that says you don't belong up there."
+  },
+  "PG:1536": {
+   "title": "The Most Important Thing That Trumps All When Presenting",
+   "url": "https://www.presentation-guru.com/the-most-important-thing-that-trumps-all-when-presenting/",
+   "author": "Jim Harvey",
+   "site": "Presentation Guru",
+   "items": [
+    13,
+    59
+   ],
+   "why": "Status decides how people hear you. Start kind and gracious, and never talk down or up."
+  },
+  "JH:speech-structure-the-bad-news-presentation": {
+   "title": "How to structure a bad news presentation",
+   "url": "https://jim-harvey.com/blog/speech-structure-the-bad-news-presentation",
+   "author": "Jim Harvey",
+   "site": "jim-harvey.com",
+   "items": [
+    26,
+    13
+   ],
+   "why": "Own the facts, contain the damage, show the fix."
+  },
+  "PG:556": {
+   "title": "How The Ladder of Abstraction Can Help The Public Speaker",
+   "url": "https://www.presentation-guru.com/the-ladder-of-abstraction-for-speakers/",
+   "author": "Jim Harvey",
+   "site": "Presentation Guru",
+   "items": [
+    21,
+    14,
+    16
+   ],
+   "why": "Move between the big idea and the concrete step, so people see the vision and know how to act on it."
+  },
+  "MoS:26111": {
+   "title": "Making it Stick: Credibility Counts",
+   "url": "https://mannerofspeaking.org/2009/09/30/making-it-stick-credibility-counts/",
+   "author": "John Zimmer",
+   "site": "Manner of Speaking",
+   "items": [
+    36,
+    15
+   ],
+   "why": "The details that make a claim believable, and why credibility makes a message stick."
+  },
+  "MoS:15503": {
+   "title": "You know more than you think you do",
+   "url": "https://mannerofspeaking.org/2018/12/18/dolly-chugh-and-a-lesson-about-speaking-with-notes/",
+   "author": "John Zimmer",
+   "site": "Manner of Speaking",
+   "items": [
+    46,
+    16,
+    14
+   ],
+   "why": "Dolly Chugh's notes show that you know more than you think. Trust your preparation."
+  },
+  "PG:9195": {
+   "title": "The Most Reliable Places to Find Credible Data",
+   "url": "https://www.presentation-guru.com/the-most-reliable-places-to-find-credible-data/",
+   "author": "Rakiah Oneeb",
+   "site": "Presentation Guru",
+   "items": [
+    15,
+    36,
+    16,
+    23
+   ],
+   "why": "Where to find data that will stand up when someone in the audience challenges it."
+  },
+  "PG:1063": {
+   "title": "Mehrabian's Myth - Speakers, Misinformation, Untruths",
+   "url": "https://www.presentation-guru.com/mehrabians-myth/",
+   "author": "Nick Morgan",
+   "site": "Presentation Guru",
+   "items": [
+    57,
+    15
+   ],
+   "why": "The famous 7-38-55 statistic is a myth. Why it matters to check what you quote."
+  },
+  "MoS:46032": {
+   "title": "Three questions that matter",
+   "url": "https://mannerofspeaking.org/2026/01/13/three-questions-your-audience-has/",
+   "author": "John Zimmer",
+   "site": "Manner of Speaking",
+   "items": [
+    18,
+    17
+   ],
+   "why": "Your audience always asks What? So what? Now what? Make sure you answer all three."
+  },
+  "JH:speech-structure-the-justification-of-a-decision-presentation": {
+   "title": "How to present and justify a decision",
+   "url": "https://jim-harvey.com/blog/speech-structure-the-justification-of-a-decision-presentation",
+   "author": "Jim Harvey",
+   "site": "jim-harvey.com",
+   "items": [
+    26,
+    18
+   ],
+   "why": "Agree the criteria first and the choice almost makes itself."
+  },
+  "MoS:46120": {
+   "title": "The Coffee Test",
+   "url": "https://mannerofspeaking.org/2026/05/13/the-coffee-test/",
+   "author": "John Zimmer",
+   "site": "Manner of Speaking",
+   "items": [
+    19,
+    20
+   ],
+   "why": "Would you say it this way over coffee? A quick test for a clear core message."
+  },
+  "PG:1273": {
+   "title": "Lessons from a TEDx Event",
+   "url": "https://www.presentation-guru.com/lessons-from-a-tedx-event/",
+   "author": "John Zimmer",
+   "site": "Presentation Guru",
+   "items": [
+    20,
+    44
+   ],
+   "why": "What John learned preparing for TEDx: find your message, test it, then rehearse until it is yours."
+  },
+  "JH:speech-structure-the-strategy-recommendation-presentation": {
+   "title": "How to structure a strategy recommendation",
+   "url": "https://jim-harvey.com/blog/speech-structure-the-strategy-recommendation-presentation",
+   "author": "Jim Harvey",
+   "site": "jim-harvey.com",
+   "items": [
+    26,
+    18
+   ],
+   "why": "Make the case for change before you sell the answer."
+  },
+  "PG:2123": {
+   "title": "The 4 Most Important Steps When Preparing Your Speech",
+   "url": "https://www.presentation-guru.com/the-4-most-important-steps-when-preparing-your-speech/",
+   "author": "John Zimmer",
+   "site": "Presentation Guru",
+   "items": [
+    2,
+    17
+   ],
+   "why": "Preparation is the hidden part of the iceberg. Four steps to get it right before you write a word."
+  },
+  "MoS:46153": {
+   "title": "11 Lessons from Terry Szuplat, Speechwriter for Barack Obama",
+   "url": "https://mannerofspeaking.org/2026/07/23/11-lessons-from-terry-szuplat-speechwriter-for-barack-obama/",
+   "author": "John Zimmer",
+   "site": "Manner of Speaking",
+   "items": [
+    35,
+    19
+   ],
+   "why": "Lessons from Obama's speechwriter on finding the one idea and the words that carry it."
+  },
+  "MoS:42689": {
+   "title": "One Thing: stick to that",
+   "url": "https://mannerofspeaking.org/2021/04/16/one-thing-stick-to-that-and-everything-else-dont-mean-shit/",
+   "author": "John Zimmer",
+   "site": "Manner of Speaking",
+   "items": [
+    19,
+    21
+   ],
+   "why": "Find your one thing and stick to it. Everything else is detail."
+  },
+  "MoS:42386": {
+   "title": "An important question for every speaker",
+   "url": "https://mannerofspeaking.org/2021/01/08/important-question/",
+   "author": "John Zimmer",
+   "site": "Manner of Speaking",
+   "items": [
+    18,
+    4
+   ],
+   "why": "Why should this audience care? If you can't answer, you have a problem."
+  },
+  "PG:4110": {
+   "title": "The Best Way to Explain Complex Concepts - Part 2",
+   "url": "https://www.presentation-guru.com/the-best-way-to-explain-complex-concepts-part-2/",
+   "author": "Jim Harvey",
+   "site": "Presentation Guru",
+   "items": [
+    21,
+    37
+   ],
+   "why": "A simple five-step process to explain a complex subject to a general audience."
+  },
+  "MoS:6195": {
+   "title": "25 Ways to Make a Point",
+   "url": "https://mannerofspeaking.org/2011/05/04/25-ways-to-make-a-point/",
+   "author": "John Zimmer",
+   "site": "Manner of Speaking",
+   "items": [
+    36,
+    39,
+    23
+   ],
+   "why": "Twenty-five ways to make a point land: stories, data, analogies, quotes and more."
+  },
+  "MoS:45509": {
+   "title": "It's too damn much!",
+   "url": "https://mannerofspeaking.org/2025/03/19/simple-slides-for-a-powerpoint-presentation/",
+   "author": "John Zimmer",
+   "site": "Manner of Speaking",
+   "items": [
+    33,
+    24
+   ],
+   "why": "A slide is not a report. Why packed slides lose the audience, and what to do instead."
+  },
+  "PG:3193": {
+   "title": "The Best Way to Explain Complex Concepts - Part 1",
+   "url": "https://www.presentation-guru.com/the-best-way-to-explain-complex-concepts-part-1/",
+   "author": "Jim Harvey",
+   "site": "Presentation Guru",
+   "items": [
+    21,
+    37
+   ],
+   "why": "Einstein's test: if you can't explain it simply, you don't understand it well enough. How to start."
+  },
+  "JH:einstein-on-explaining-a-complex-concept": {
+   "title": "How to explain a complex idea: a lesson from Einstein",
+   "url": "https://jim-harvey.com/blog/einstein-on-explaining-a-complex-concept",
+   "author": "Jim Harvey",
+   "site": "jim-harvey.com",
+   "items": [
+    21,
+    37
+   ],
+   "why": "Einstein, a blind friend and a glass of milk. How to explain something complicated."
+  },
+  "PG:1122": {
+   "title": "Ethos, Pathos, Logos - The Three Pillars of Rhetoric",
+   "url": "https://www.presentation-guru.com/ethos-pathos-logos-the-three-pillars-of-rhetoric/",
+   "author": "John Zimmer",
+   "site": "Presentation Guru",
+   "items": [
+    22,
+    35
+   ],
+   "why": "Aristotle's three pillars of persuasion: credibility, emotion and logic, and how to balance them."
+  },
+  "MoS:45463": {
+   "title": "The Three Rhetorical Musketeers",
+   "url": "https://mannerofspeaking.org/2025/02/09/the-three-rhetorical-musketeers-2/",
+   "author": "John Zimmer",
+   "site": "Manner of Speaking",
+   "items": [
+    22,
+    35
+   ],
+   "why": "Ethos, pathos and logos: the three rhetorical musketeers, and how they work together."
+  },
+  "JH:how-to-structure-a-speech-or-presentation": {
+   "title": "How to structure a speech or presentation",
+   "url": "https://jim-harvey.com/blog/how-to-structure-a-speech-or-presentation",
+   "author": "Jim Harvey",
+   "site": "jim-harvey.com",
+   "items": [
+    25,
+    26
+   ],
+   "why": "The three-act structure every storyteller uses, and how to put it to work in a business presentation."
+  },
+  "PG:10475": {
+   "title": "A Good Presentation Needs Structure",
+   "url": "https://www.presentation-guru.com/a-good-presentation-needs-structure/",
+   "author": "John Zimmer",
+   "site": "Presentation Guru",
+   "items": [
+    26,
+    27
+   ],
+   "why": "Your presentation is a bridge to the audience. Build it with a clear structure and signposts."
+  },
+  "PG:7702": {
+   "title": "10 Tips for Starting Brilliantly",
+   "url": "https://www.presentation-guru.com/10-tips-for-starting-brilliantly/",
+   "author": "Jim Harvey",
+   "site": "Presentation Guru",
+   "items": [
+    27
+   ],
+   "why": "The first two minutes are when you have full attention. Ten ways to use them."
+  },
+  "PG:6258": {
+   "title": "Rethinking Final Slides",
+   "url": "https://www.presentation-guru.com/rethinking-final-slides/",
+   "author": "John Zimmer",
+   "site": "Presentation Guru",
+   "items": [
+    28,
+    33
+   ],
+   "why": "End with a bang, not a fizzle. Better options than the 'Questions?' slide."
+  },
+  "PG:12466": {
+   "title": "Make Your Sales Presentations Land and Stick: Using Ancient Stories to Sell Modern Technology",
+   "url": "https://www.presentation-guru.com/make-your-sales-presentations-land-and-stick-using-ancient-stories-to-sell-modern-technology/",
+   "author": "Jim Harvey",
+   "site": "Presentation Guru",
+   "items": [
+    25,
+    39
+   ],
+   "why": "Seven ancient story plots, and how to use them so a sales message lands and sticks."
+  },
+  "PG:7815": {
+   "title": "10 Tips for Building a Strong Story",
+   "url": "https://www.presentation-guru.com/10-tips-for-building-a-strong-story/",
+   "author": "Jim Harvey",
+   "site": "Presentation Guru",
+   "items": [
+    25,
+    39
+   ],
+   "why": "Ten steps to build a story that makes your point interesting and memorable."
+  },
+  "PG:1496": {
+   "title": "Even the Shortest Story Needs Structure",
+   "url": "https://www.presentation-guru.com/even-the-shortest-story-needs-structure/",
+   "author": "Jim Harvey",
+   "site": "Presentation Guru",
+   "items": [
+    25,
+    39
+   ],
+   "why": "Even a 60-second story has three acts. A short example taken apart to show how."
+  },
+  "MoS:45711": {
+   "title": "Making the Pattern",
+   "url": "https://mannerofspeaking.org/2025/10/23/magicians-and-public-speaking/",
+   "author": "Stephen Welch",
+   "site": "Manner of Speaking",
+   "items": [
+    26,
+    25
+   ],
+   "why": "Borrowed from magicians: how to set up a pattern the audience can follow."
+  },
+  "MoS:45545": {
+   "title": "Signpost your presentation",
+   "url": "https://mannerofspeaking.org/2025/04/16/signpost-your-presentation/",
+   "author": "John Zimmer",
+   "site": "Manner of Speaking",
+   "items": [
+    26,
+    27
+   ],
+   "why": "The brain wants meaning before detail. Signpost the route before you start the journey."
+  },
+  "PG:7907": {
+   "title": "10 Tips for the Final Polish",
+   "url": "https://www.presentation-guru.com/10-tips-for-the-final-polish/",
+   "author": "Jim Harvey",
+   "site": "Presentation Guru",
+   "items": [
+    29,
+    44
+   ],
+   "why": "Ten small touches that set you apart from presenters who just turn up and click."
+  },
+  "MoS:43387": {
+   "title": "Empathy for your audience",
+   "url": "https://mannerofspeaking.org/2022/02/21/empathy-for-your-audience/",
+   "author": "John Zimmer",
+   "site": "Manner of Speaking",
+   "items": [
+    2,
+    4,
+    29,
+    30
+   ],
+   "why": "Why a test audience shows you what your slides assume they already know."
+  },
+  "MoS:11849": {
+   "title": "Bill Clinton Preparing for a 1993 Address to the Nation",
+   "url": "https://mannerofspeaking.org/2015/09/07/fascinating-video-bill-clinton-preparing-for-a-1993-address-to-the-nation/",
+   "author": "John Zimmer",
+   "site": "Manner of Speaking",
+   "items": [
+    44,
+    29
+   ],
+   "why": "A rare look at a president preparing minutes before a broadcast. Preparation never stops."
+  },
+  "MoS:9310": {
+   "title": "What Bill Clinton Wrote and What Bill Clinton Said",
+   "url": "https://mannerofspeaking.org/2012/09/21/what-bill-clinton-wrote-and-what-bill-clinton-said/",
+   "author": "John Zimmer",
+   "site": "Manner of Speaking",
+   "items": [
+    29,
+    46
+   ],
+   "why": "Bill Clinton changed his speech as he delivered it. Why the best speakers keep refining."
+  },
+  "PG:11090": {
+   "title": "What Are the Simple Rules that Help Us Design Better Visual Aids?",
+   "url": "https://www.presentation-guru.com/what-are-the-simple-rules-that-help-us-design-better-visual-aids/",
+   "author": "Jim Harvey",
+   "site": "Presentation Guru",
+   "items": [
+    31,
+    33
+   ],
+   "why": "Simple rules, backed by research, for visual aids that help the audience instead of distracting them."
+  },
+  "JH:should-i-share-my-slides-before-a-presentation": {
+   "title": "Should I share my slides before a presentation?",
+   "url": "https://jim-harvey.com/blog/should-i-share-my-slides-before-a-presentation",
+   "author": "Jim Harvey",
+   "site": "jim-harvey.com",
+   "items": [
+    32
+   ],
+   "why": "The organisers want your slides in advance. Three ways to handle the request."
+  },
+  "PG:11116": {
+   "title": "What Are the Simple Rules that Help Us Design Better Visual Aids? - Part Two",
+   "url": "https://www.presentation-guru.com/what-are-the-simple-rules-that-help-us-design-better-visual-aids-part-two/",
+   "author": "Jim Harvey",
+   "site": "Presentation Guru",
+   "items": [
+    31,
+    33
+   ],
+   "why": "Remove clutter, replace bullets, one idea per slide. The rest of the rules for better slides."
+  },
+  "PG:4840": {
+   "title": "How to \"Prop Up\" your Next Presentation",
+   "url": "https://www.presentation-guru.com/how-to-prop-up-your-next-presentation/",
+   "author": "John Zimmer",
+   "site": "Presentation Guru",
+   "items": [
+    34
+   ],
+   "why": "How objects can make an abstract point real, and how to use them without a mishap."
+  },
+  "PG:10960": {
+   "title": "There Are Only 6 Types of Slides You Should Be Using - and This Isn't One of Them!",
+   "url": "https://www.presentation-guru.com/there-are-only-6-types-of-slides-you-should-be-using-and-this-isnt-one-of-them/",
+   "author": "Jim Harvey",
+   "site": "Presentation Guru",
+   "items": [
+    31,
+    33
+   ],
+   "why": "Six kinds of slide that earn their place, each carrying one idea that supports what you say."
+  },
+  "PG:7826": {
+   "title": "10 Tips for Creating Great Visual Aids",
+   "url": "https://www.presentation-guru.com/10-tips-for-creating-great-visual-aids/",
+   "author": "Jim Harvey",
+   "site": "Presentation Guru",
+   "items": [
+    31,
+    33
+   ],
+   "why": "Ten golden rules for visual aids. Put up much less, and use visuals for emphasis."
+  },
+  "MoS:39529": {
+   "title": "6 tips for better visual aids",
+   "url": "https://mannerofspeaking.org/2020/05/14/how-to-design-and-use-visual-aids-effectively/",
+   "author": "John Zimmer",
+   "site": "Manner of Speaking",
+   "items": [
+    31,
+    33
+   ],
+   "why": "Six tips from John and Jim for visual aids that support your message."
+  },
+  "JH:choosing-fonts-for-presentation-slides": {
+   "title": "How to choose fonts for presentation slides",
+   "url": "https://jim-harvey.com/blog/choosing-fonts-for-presentation-slides",
+   "author": "Jim Harvey",
+   "site": "jim-harvey.com",
+   "items": [
+    33
+   ],
+   "why": "Your font speaks before you do. A few rules for choosing well."
+  },
+  "JH:how-to-use-bullet-points-in-presentation-slides": {
+   "title": "How to use bullet points in presentation slides",
+   "url": "https://jim-harvey.com/blog/how-to-use-bullet-points-in-presentation-slides",
+   "author": "Jim Harvey",
+   "site": "jim-harvey.com",
+   "items": [
+    33
+   ],
+   "why": "Bullet points are not the enemy. Three rules for using them well."
+  },
+  "JH:how-to-make-anything-interesting": {
+   "title": "How to make anything interesting: 5 rules",
+   "url": "https://jim-harvey.com/blog/how-to-make-anything-interesting",
+   "author": "Jim Harvey",
+   "site": "jim-harvey.com",
+   "items": [
+    35,
+    36
+   ],
+   "why": "There is no such thing as a dull subject. Five rules for making anything interesting."
+  },
+  "MoS:26110": {
+   "title": "Making it Stick: Be Concrete",
+   "url": "https://mannerofspeaking.org/2009/09/24/making-it-stick-be-concrete/",
+   "author": "John Zimmer",
+   "site": "Manner of Speaking",
+   "items": [
+    35,
+    36,
+    23
+   ],
+   "why": "Abstract words slip away. Make your point concrete and people remember it."
+  },
+  "PG:11041": {
+   "title": "A Masterclass in Rhetoric - Make Your Words Sing Like Obama",
+   "url": "https://www.presentation-guru.com/a-masterclass-in-rhetoric-a-presentation-guru-podcast/",
+   "author": "Jim Harvey",
+   "site": "Presentation Guru",
+   "items": [
+    35
+   ],
+   "why": "A recorded masterclass on the rhetorical devices that make words memorable."
+  },
+  "MoS:12744": {
+   "title": "8 Tips from Kurt Vonnegut to Make You a Better Speaker",
+   "url": "https://mannerofspeaking.org/2016/03/26/8-tips-from-kurt-vonnegut-to-make-you-a-better-speaker/",
+   "author": "John Zimmer",
+   "site": "Manner of Speaking",
+   "items": [
+    35,
+    37
+   ],
+   "why": "Kurt Vonnegut's writing rules, adapted for speakers: simple, clear and honest."
+  },
+  "MoS:5928": {
+   "title": "Ten Commandments for Writing and Speaking",
+   "url": "https://mannerofspeaking.org/2011/03/21/ten-commandments-for-writing-and-speaking/",
+   "author": "John Zimmer",
+   "site": "Manner of Speaking",
+   "items": [
+    35,
+    37
+   ],
+   "why": "Ten plain-language rules for writing and speaking that everyone understands."
+  },
+  "JH:jeremy-clarkson-only-had-one-verbal-trick": {
+   "title": "Jeremy Clarkson only had one verbal trick. It works",
+   "url": "https://jim-harvey.com/blog/jeremy-clarkson-only-had-one-verbal-trick",
+   "author": "Jim Harvey",
+   "site": "jim-harvey.com",
+   "items": [
+    35
+   ],
+   "why": "One simple metaphor can carry a message. How to find yours."
+  },
+  "JH:speech-structure-the-training-or-teaching-presentation": {
+   "title": "How to structure a training presentation",
+   "url": "https://jim-harvey.com/blog/speech-structure-the-training-or-teaching-presentation",
+   "author": "Jim Harvey",
+   "site": "jim-harvey.com",
+   "items": [
+    26,
+    38
+   ],
+   "why": "Explain it, let them try it, then review it. A structure for teaching a skill."
+  },
+  "PG:11007": {
+   "title": "Storytelling 101 - A Presentation Guru Podcast",
+   "url": "https://www.presentation-guru.com/storytelling-101-a-presentation-guru-podcast/",
+   "author": "Jim Harvey",
+   "site": "Presentation Guru",
+   "items": [
+    39
+   ],
+   "why": "A recorded session on the secrets of storytelling for business presenters."
+  },
+  "PG:1028": {
+   "title": "How Short Can a Story Be? Ernest Hemingway's Special Gift",
+   "url": "https://www.presentation-guru.com/ernest-hemingway-how-short-can-a-story-be/",
+   "author": "Jim Harvey",
+   "site": "Presentation Guru",
+   "items": [
+    39
+   ],
+   "why": "Six words were enough for Hemingway. How long a story really needs to be."
+  },
+  "JH:five-easy-ways-to-inspire-your-audience": {
+   "title": "How to inspire an audience: 5 easy ways",
+   "url": "https://jim-harvey.com/blog/five-easy-ways-to-inspire-your-audience",
+   "author": "Jim Harvey",
+   "site": "jim-harvey.com",
+   "items": [
+    59,
+    39
+   ],
+   "why": "Children inspire us without trying. Five ways to do the same from the stage."
+  },
+  "JH:when-presenting-show-dont-tell": {
+   "title": "When presenting, show don't tell",
+   "url": "https://jim-harvey.com/blog/when-presenting-show-dont-tell",
+   "author": "Jim Harvey",
+   "site": "jim-harvey.com",
+   "items": [
+    36,
+    39
+   ],
+   "why": "Tell them your message, then show them the evidence."
+  },
+  "MoS:32851": {
+   "title": "What questions do you have for me?",
+   "url": "https://mannerofspeaking.org/2019/12/29/what-questions-do-you-have-for-me/",
+   "author": "John Zimmer",
+   "site": "Manner of Speaking",
+   "items": [
+    40,
+    41
+   ],
+   "why": "Ask 'What questions do you have for me?' and watch more hands go up."
+  },
+  "PG:3022": {
+   "title": "How to Prepare for the Unexpected Questions",
+   "url": "https://www.presentation-guru.com/how-to-prepare-for-the-unexpected-question/",
+   "author": "Jim Harvey",
+   "site": "Presentation Guru",
+   "items": [
+    41,
+    42
+   ],
+   "why": "Most unexpected questions can be expected. How to list them and prepare your answers."
+  },
+  "MoS:9111": {
+   "title": "Presentations: When to Take Questions",
+   "url": "https://mannerofspeaking.org/2012/07/25/presentations-when-to-take-questions/",
+   "author": "John Zimmer",
+   "site": "Manner of Speaking",
+   "items": [
+    40,
+    42
+   ],
+   "why": "During, after or both? How to decide when to take questions."
+  },
+  "PG:1775": {
+   "title": "The Most Successful Ways to Answer Questions From Your Audience",
+   "url": "https://www.presentation-guru.com/techniques-for-handling-questions-during-a-presentation/",
+   "author": "Simon Raybould",
+   "site": "Presentation Guru",
+   "items": [
+    41,
+    42,
+    43
+   ],
+   "why": "Practical ways to prepare for audience questions and answer them with confidence."
+  },
+  "MoS:12880": {
+   "title": "14 Public Speaking Lessons from the United States Supreme Court",
+   "url": "https://mannerofspeaking.org/2016/04/21/14-public-speaking-lessons-from-the-united-states-supreme-court/",
+   "author": "John Zimmer",
+   "site": "Manner of Speaking",
+   "items": [
+    41,
+    46
+   ],
+   "why": "Fourteen lessons from the US Supreme Court on handling tough questions under pressure."
+  },
+  "PG:10551": {
+   "title": "How to Encourage Audience Engagement and Follow-Up Questions",
+   "url": "https://www.presentation-guru.com/how-to-encourage-audience-engagement-and-follow-up-questions/",
+   "author": "Leo VBQ",
+   "site": "Presentation Guru",
+   "items": [
+    38,
+    40,
+    60
+   ],
+   "why": "Read your audience well and the questions follow. How to encourage them."
+  },
+  "MoS:46186": {
+   "title": "Build an escape ramp for your presentation",
+   "url": "https://mannerofspeaking.org/2026/12/02/build-an-escape-ramp-for-your-presentation/",
+   "author": "John Zimmer",
+   "site": "Manner of Speaking",
+   "items": [
+    46,
+    45
+   ],
+   "why": "Plan an escape ramp: know in advance what to cut if your time shrinks."
+  },
+  "PG:4947": {
+   "title": "Look Effortlessly Expert as you Present with PowerPoint",
+   "url": "https://www.presentation-guru.com/look-effortlessly-expert-as-you-present-with-powerpoint/",
+   "author": "Jim Harvey",
+   "site": "Presentation Guru",
+   "items": [
+    46,
+    55
+   ],
+   "why": "Control the technology so you look in charge of your subject, your nerves and your slides."
+  },
+  "MoS:15035": {
+   "title": "Be prepared to cut your presentation short",
+   "url": "https://mannerofspeaking.org/2018/07/08/be-prepared-to-cut-your-ending-short/",
+   "author": "John Zimmer",
+   "site": "Manner of Speaking",
+   "items": [
+    45,
+    46
+   ],
+   "why": "Your time slot will get cut one day. How to be ready."
+  },
+  "MoS:7720": {
+   "title": "Rick Perry's \"Oops\" Moment and Five Lessons We Can Learn",
+   "url": "https://mannerofspeaking.org/2011/11/12/rick-perrys-oops-moment-and-five-lessons-we-can-learn/",
+   "author": "John Zimmer",
+   "site": "Manner of Speaking",
+   "items": [
+    46,
+    44
+   ],
+   "why": "Drawing a blank on stage. Five lessons from Rick Perry's 'Oops' moment."
+  },
+  "MoS:26099": {
+   "title": "A Noteworthy Idea",
+   "url": "https://mannerofspeaking.org/2009/08/05/a-noteworthy-idea/",
+   "author": "John Zimmer",
+   "site": "Manner of Speaking",
+   "items": [
+    46,
+    44
+   ],
+   "why": "When to use notes, and how to make them work for you instead of against you."
+  },
+  "JH:how-to-get-better-at-winging-it-in-presentations": {
+   "title": "How to get better at 'winging it' in presentations",
+   "url": "https://jim-harvey.com/blog/how-to-get-better-at-winging-it-in-presentations",
+   "author": "Jim Harvey",
+   "site": "jim-harvey.com",
+   "items": [
+    46
+   ],
+   "why": "Winging it well is mostly preparation. Four steps to handling the unexpected."
+  },
+  "JH:what-happens-when-you-fall-off-the-stage": {
+   "title": "What happens when you fall off the stage?",
+   "url": "https://jim-harvey.com/blog/what-happens-when-you-fall-off-the-stage",
+   "author": "Jim Harvey",
+   "site": "jim-harvey.com",
+   "items": [
+    58,
+    46
+   ],
+   "why": "A client, a curtain and a standing ovation. Why audiences forgive almost anything."
+  },
+  "PG:7892": {
+   "title": "10 Tips for Using Your Voice",
+   "url": "https://www.presentation-guru.com/10-tips-for-using-your-voice/",
+   "author": "Jim Harvey",
+   "site": "Presentation Guru",
+   "items": [
+    47,
+    48,
+    49,
+    50,
+    51
+   ],
+   "why": "Ten tips to use your voice well, from rehearsing in the room to projecting without shouting."
+  },
+  "MoS:46079": {
+   "title": "What the cobblestones of Warsaw can teach us about public speaking",
+   "url": "https://mannerofspeaking.org/2026/02/13/speaking-with-deliberation/",
+   "author": "John Zimmer",
+   "site": "Manner of Speaking",
+   "items": [
+    49,
+    48
+   ],
+   "why": "Slow down. What icy cobblestones teach about speaking with deliberation."
+  },
+  "PG:7886": {
+   "title": "10 Tips for Freshening Your Delivery",
+   "url": "https://www.presentation-guru.com/10-tips-for-freshening-your-delivery/",
+   "author": "Jim Harvey",
+   "site": "Presentation Guru",
+   "items": [
+    49,
+    57
+   ],
+   "why": "Ten ways to keep your delivery fresh, including the one most presenters need: stop reading your slides."
+  },
+  "PG:10201": {
+   "title": "7 Ways a Voice Coach Will Make You a Better Public Speaker",
+   "url": "https://www.presentation-guru.com/7-ways-a-voice-coach-will-make-you-a-better-public-speaker/",
+   "author": "Donna Maurer",
+   "site": "Presentation Guru",
+   "items": [
+    47,
+    51,
+    49
+   ],
+   "why": "What a voice coach works on: clarity, volume, pace and range, and why it pays off."
+  },
+  "PG:8140": {
+   "title": "How to Make Sure Your Accent Won't Ruin Your Career",
+   "url": "https://www.presentation-guru.com/how-to-make-sure-your-accent-wont-ruin-your-career/",
+   "author": "Jim Harvey",
+   "site": "Presentation Guru",
+   "items": [
+    47,
+    52
+   ],
+   "why": "If English is your second language: be carefree, be careful, and a few tricks to be understood."
+  },
+  "PG:8018": {
+   "title": "10 Tips for Presenting in English",
+   "url": "https://www.presentation-guru.com/10-tips-for-presenting-in-english/",
+   "author": "Jim Harvey",
+   "site": "Presentation Guru",
+   "items": [
+    52,
+    47
+   ],
+   "why": "The meaning of your message is what the listener understands. Ten tips for presenting in English."
+  },
+  "JH:einstein-had-a-foreign-accent": {
+   "title": "Einstein had a foreign accent. Do you think he was stupid?",
+   "url": "https://jim-harvey.com/blog/einstein-had-a-foreign-accent",
+   "author": "Jim Harvey",
+   "site": "jim-harvey.com",
+   "items": [
+    47,
+    52
+   ],
+   "why": "Native and second-language speakers both struggle with international audiences. How to fix it."
+  },
+  "MoS:19466": {
+   "title": "Patrick Stewart: A lesson from Shakespeare and Star Trek",
+   "url": "https://mannerofspeaking.org/2019/02/11/lesson-shakespeare-star-trek/",
+   "author": "John Zimmer",
+   "site": "Manner of Speaking",
+   "items": [
+    47,
+    49
+   ],
+   "why": "Patrick Stewart's voice training, and what any speaker can borrow from it."
+  },
+  "MoS:9009": {
+   "title": "Ten Tips on Using Body Language When Delivering a Speech",
+   "url": "https://mannerofspeaking.org/2012/06/18/ten-tips-on-using-body-language-when-delivering-a-speech/",
+   "author": "John Zimmer",
+   "site": "Manner of Speaking",
+   "items": [
+    53,
+    54,
+    55,
+    56
+   ],
+   "why": "Douglas Kruger's ten tips on using body language when you deliver a speech."
+  },
+  "MoS:42928": {
+   "title": "Charisma: It's what you do that counts",
+   "url": "https://mannerofspeaking.org/2021/06/17/charisma/",
+   "author": "John Zimmer",
+   "site": "Manner of Speaking",
+   "items": [
+    57,
+    54
+   ],
+   "why": "Charisma is what you do, not who you are. Actions anyone can learn."
+  },
+  "MoS:1413": {
+   "title": "Look this way, please",
+   "url": "https://mannerofspeaking.org/2009/11/14/eyes-look-this-way/",
+   "author": "John Zimmer",
+   "site": "Manner of Speaking",
+   "items": [
+    56,
+    55
+   ],
+   "why": "Make the people in your pictures look at your words, and the audience looks too."
+  },
+  "MoS:45578": {
+   "title": "Movement on stage emphasizes an idea",
+   "url": "https://mannerofspeaking.org/2025/06/11/movement-on-stage/",
+   "author": "John Zimmer",
+   "site": "Manner of Speaking",
+   "items": [
+    53,
+    55
+   ],
+   "why": "Step forward for a positive idea, back for a negative one. Movement that adds meaning."
+  },
+  "MoS:14172": {
+   "title": "12 easy hacks to be more charismatic",
+   "url": "https://mannerofspeaking.org/2017/10/04/12-easy-hacks-to-be-more-charismatic/",
+   "author": "John Zimmer",
+   "site": "Manner of Speaking",
+   "items": [
+    57,
+    54
+   ],
+   "why": "Twelve small, learnable habits that make you more charismatic."
+  },
+  "MoS:26103": {
+   "title": "Gone Walkabout",
+   "url": "https://mannerofspeaking.org/2009/08/25/gone-walkabout/",
+   "author": "John Zimmer",
+   "site": "Manner of Speaking",
+   "items": [
+    53,
+    55
+   ],
+   "why": "Walking around isn't the same as moving with purpose. When to move and when to stand."
+  },
+  "JH:examples-of-strokes": {
+   "title": "Verbal and non-verbal strokes: examples that build rapport",
+   "url": "https://jim-harvey.com/blog/examples-of-strokes",
+   "author": "Jim Harvey",
+   "site": "jim-harvey.com",
+   "items": [
+    60,
+    59
+   ],
+   "why": "The small signals that make people feel liked and understood."
+  },
+  "MoS:26101": {
+   "title": "Listen Up!",
+   "url": "https://mannerofspeaking.org/2009/08/18/listen-up/",
+   "author": "John Zimmer",
+   "site": "Manner of Speaking",
+   "items": [
+    60
+   ],
+   "why": "The speaker's job when the audience talks: listen properly before you answer."
+  },
+  "PG:4537": {
+   "title": "This is What Every Nervous Speaker Needs to Be Told",
+   "url": "https://www.presentation-guru.com/this-is-what-every-nervous-speaker-needs-to-be-told/",
+   "author": "Jim Harvey",
+   "site": "Presentation Guru",
+   "items": [
+    58
+   ],
+   "why": "Three plain rules from thousands of speakers to build confidence faster."
+  },
+  "PG:8867": {
+   "title": "Fear and Nerves Are Normal - Here's How to Deal with Them",
+   "url": "https://www.presentation-guru.com/fear-and-nerves-are-normal-but-heres-how-to-deal-with-them/",
+   "author": "John Zimmer",
+   "site": "Presentation Guru",
+   "items": [
+    58
+   ],
+   "why": "Fear is normal, even for experts. Practical ways to work with it."
+  }
+ }
+}
