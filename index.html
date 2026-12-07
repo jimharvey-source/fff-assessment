@@ -220,11 +220,14 @@ body{font-family:'Barlow',sans-serif;background:var(--white);color:var(--black);
 .pro-buy{background:var(--red);color:var(--white);border:0;font-family:'Barlow Condensed',sans-serif;font-size:18px;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;padding:14px 30px;cursor:pointer;border-radius:2px;}
 .pro-buy:hover{background:var(--red-dark);}
 .pro-buy[disabled]{opacity:0.6;cursor:default;}
+.pro-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:16px;}
+.pro-actions .pro-buy,.pro-actions .pro-code-btn{flex:1 1 220px;}
+.pro-code-btn{background:transparent;color:var(--white);border:2px solid var(--white);font-family:'Barlow Condensed',sans-serif;font-size:18px;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;padding:12px 30px;cursor:pointer;border-radius:2px;}
+.pro-code-btn:hover,.pro-code-btn.on{background:var(--white);color:var(--black);}
 .pro-optin{display:block;font-size:14px;color:rgba(255,255,255,0.8);margin:0 0 16px;cursor:pointer;}
 .pro-optin input{margin-right:8px;vertical-align:-1px;}
 .pro-small{font-size:13px!important;color:rgba(255,255,255,0.55)!important;margin-top:10px!important;}
-.pro-code-toggle{background:none;border:0;color:var(--white);text-decoration:underline;font-family:'Barlow',sans-serif;font-size:14px;cursor:pointer;padding:0;margin-top:18px;}
-.pro-code-row{display:none;gap:10px;margin-top:12px;flex-wrap:wrap;}
+.pro-code-row{display:none;gap:10px;margin:0 0 16px;flex-wrap:wrap;}
 .pro-code-row.show{display:flex;}
 .pro-code-row input{flex:1 1 180px;padding:11px 14px;font-family:'Barlow',sans-serif;font-size:15px;text-transform:uppercase;border:1px solid #444;background:#1d1d1d;color:var(--white);border-radius:2px;}
 .pro-code-row button{background:var(--white);color:var(--black);border:0;font-family:'Barlow',sans-serif;font-weight:600;padding:11px 20px;cursor:pointer;border-radius:2px;}
@@ -530,14 +533,16 @@ body{font-family:'Barlow',sans-serif;background:var(--white);color:var(--black);
         <input type="email" id="pro-email" maxlength="120" placeholder="Your email address" autocomplete="email">
       </div>
       <p class="pro-small" id="pro-offer-note" style="display:none;color:#fff;font-weight:600;margin-bottom:8px"></p>
-      <button class="pro-buy" id="pro-buy" type="button" onclick="proBuy()">Get my full report: &pound;39</button>
-      <label class="pro-optin"><input type="checkbox" id="pro-optin"> Send me the Presentation Guru emails as well. Unsubscribe any time.</label>
-      <p class="pro-small">Price includes VAT. Have a launch code? Enter it at checkout. Payment by Stripe. <a href="/terms" target="_blank" rel="noopener noreferrer" style="color:inherit">Terms of sale</a> and <a href="/privacy" target="_blank" rel="noopener noreferrer" style="color:inherit">privacy</a>.</p>
-      <button class="pro-code-toggle" type="button" onclick="document.getElementById('pro-code-row').classList.toggle('show')">On a programme? Enter your programme code.</button>
+      <div class="pro-actions">
+        <button class="pro-code-btn" id="pro-code-btn" type="button" onclick="proShowCode()" aria-controls="pro-code-row" aria-expanded="false">I have a code</button>
+        <button class="pro-buy" id="pro-buy" type="button" onclick="proBuy()">Get my full report: &pound;39</button>
+      </div>
       <div class="pro-code-row" id="pro-code-row">
-        <input type="text" id="pro-code" maxlength="32" placeholder="Programme code" autocomplete="off">
+        <input type="text" id="pro-code" maxlength="32" placeholder="Programme code" autocomplete="off" onkeydown="if(event.key==='Enter')proRedeem()">
         <button type="button" id="pro-redeem" onclick="proRedeem()">Unlock my report</button>
       </div>
+      <label class="pro-optin"><input type="checkbox" id="pro-optin"> Send me the Presentation Guru emails as well. Unsubscribe any time.</label>
+      <p class="pro-small">Price includes VAT. Have a discount code such as a launch offer? Choose the payment button and enter it at checkout. Payment by Stripe. <a href="/terms" target="_blank" rel="noopener noreferrer" style="color:inherit">Terms of sale</a> and <a href="/privacy" target="_blank" rel="noopener noreferrer" style="color:inherit">privacy</a>.</p>
       <p class="pro-msg" id="pro-msg"></p>
     </div>
   </div>
@@ -881,6 +886,11 @@ async function proBuy(){
     window.location.href=out.url;
   }catch(e){console.error(e);proMsg('Something went wrong. Please try again.');}
   finally{proBusy(false);}
+}
+function proShowCode(){
+  var row=document.getElementById('pro-code-row'),btn=document.getElementById('pro-code-btn');
+  var on=row.classList.toggle('show');btn.classList.toggle('on',on);btn.setAttribute('aria-expanded',on?'true':'false');
+  if(on)document.getElementById('pro-code').focus();
 }
 async function proRedeem(){
   proMsg('');proBusy(true);
