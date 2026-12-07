@@ -509,7 +509,7 @@ Each subscale page runs under the four locked headers. What this measures and Wh
 4. Decide who each piece of detail is for. If it serves you more than the audience, move it to a note they can read afterwards.
 5. Boil the presentation down to its essence, the way a cook reduces a sauce: shorter and stronger, with none of the flavour lost. Then say it aloud in under a minute.
 
-**From Jim's notebook.** "If you cannot explain what you want to say in a single sentence, you do not know." (Presentation Guru, 2018)
+**From Jim's notebook.** "If you cannot explain what you want to say in a single sentence, you do not know." (quoting Philip Collins, The Art of Speeches and Presentations, Wiley, 2012)
 
 **Go deeper.** Chapter Three. Workbook Tool 3: The Central Argument, and Tool 6: Clutter Audit.
 
