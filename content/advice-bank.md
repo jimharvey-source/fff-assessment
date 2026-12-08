@@ -1085,9 +1085,9 @@ One page, at the end of every report.
 
 **The book.** Fit, Focus and Flair, by Jim Harvey and John Zimmer, goes deeper into every idea in this report. Each subscale page names the chapter to read and the workbook tool to use.
 
-**StoryMachine.** \[Shown in full when a priority sits in Fit, Focus or Flair: Message.\] Your priorities sit in building the story. StoryMachine helps you build your next presentation in the same three acts this report describes: who the audience is, what you want from them, and the argument that gets you there. Your report gives you five stories free at storymachine.themessagebusiness.com/fffpro.
+**StoryMachine.** \[Shown in full when a priority sits in Fit, Focus or Flair: Message.\] Your priorities sit in building the story. StoryMachine helps you build your next presentation in the same three acts this report describes: who the audience is, what you want from them, and the argument that gets you there. Your report gives you a free story at storymachine.themessagebusiness.com/fffpro.
 
-&#91;Shown when both priorities sit in Flair: Delivery.\] When you next build a presentation from scratch, StoryMachine will help you get the story straight before you rehearse it. Your report gives you five stories free at storymachine.themessagebusiness.com/fffpro.
+&#91;Shown when both priorities sit in Flair: Delivery.\] When you next build a presentation from scratch, StoryMachine will help you get the story straight before you rehearse it. Your report gives you a free story at storymachine.themessagebusiness.com/fffpro.
 
 **Workshops and coaching.** If you work with a team that presents to clients, to leaders or to large audiences, The Message Business runs workshops and coaching built on Fit, Focus and Flair. Every participant starts from their own profile, and the work goes where it will make the most difference. Using FFF Pro with a team? Ask about programme codes and team licences.
 
