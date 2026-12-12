@@ -34,6 +34,8 @@ export default async function handler(req, res) {
   if (!scoring) return res.status(400).json({ error: 'The answers are incomplete. Please finish the assessment.' });
 
   // Record the registration. A storage failure must not cost the reader their PDF.
+  // When the run is stored, the PDF links straight to checkout for it.
+  let buyUrl = null;
   const { values, missing } = readEnv(['SUPABASE_URL', 'SUPABASE_SERVICE_ROLE_KEY']);
   if (!missing.length) {
     const admin = fffAdmin(values.SUPABASE_URL, values.SUPABASE_SERVICE_ROLE_KEY);
@@ -44,6 +46,7 @@ export default async function handler(req, res) {
       scoring_version: scoring.version, marketing_opt_in: marketing,
     });
     if (error) console.error('[free-report] Could not store run:', error.message);
+    else buyUrl = `${SITE_URL}/buy/${token}`;
     // Link the anonymous research row to this run, if the browser saved one.
     const responseId = typeof body.response_id === 'string' && /^[0-9a-f-]{36}$/i.test(body.response_id) ? body.response_id : null;
     if (!error && responseId) {
@@ -56,7 +59,7 @@ export default async function handler(req, res) {
 
   let pdf;
   try {
-    pdf = await renderFreeReport({ name: name || 'Your results', scoring, content: CONTENT, date: ukDate(new Date()), proUrl: SITE_URL });
+    pdf = await renderFreeReport({ name: name || 'Your results', scoring, content: CONTENT, date: ukDate(new Date()), proUrl: SITE_URL, buyUrl });
   } catch (e) {
     console.error('[free-report] Render failed:', e?.stack || e);
     return res.status(500).json({ error: 'Your PDF could not be built. Please try again in a minute.' });

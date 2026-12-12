@@ -40,6 +40,7 @@ export default async function handler(req, res) {
   const admin = fffAdmin(values.SUPABASE_URL, values.SUPABASE_SERVICE_ROLE_KEY);
   let token = null;
   let orderValue = null;
+  let buyerName = null;
 
   // ---- the gate ---------------------------------------------------------
   if (isStripe) {
@@ -52,6 +53,7 @@ export default async function handler(req, res) {
     if (session.payment_status !== 'paid') return res.status(402).json({ error: 'This report has not been paid for.' });
     token = session.metadata?.run_token || session.client_reference_id;
     orderValue = session.amount_total;
+    buyerName = session.customer_details?.name || null;
     if (!token) {
       console.error('[report] Paid session carries no run_token:', sessionId);
       return res.status(500).json({ error: 'Your payment went through, but the assessment could not be matched. Please email jim.harvey@themessagebusiness.com.' });
@@ -70,6 +72,14 @@ export default async function handler(req, res) {
   if (runError || !run) {
     console.error('[report] Run lookup failed:', runError?.message || 'no row', token);
     return res.status(500).json({ error: 'Your answers could not be found. Please email jim.harvey@themessagebusiness.com.' });
+  }
+
+  // A free-PDF run may hold only an email as its name. Use the name the buyer
+  // gave Stripe, so the report never says "Prepared for jim@...".
+  if (run.name.includes('@') && buyerName && buyerName.trim().length >= 2) {
+    run.name = buyerName.trim().slice(0, 80);
+    const { error } = await admin.from('runs').update({ name: run.name }).eq('token', token);
+    if (error) console.error('[report] Could not store buyer name:', error.message);
   }
 
   // A card order row may not exist yet if the webhook is late: make one.
